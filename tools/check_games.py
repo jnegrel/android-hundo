@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
 """Checks every game file in app/src/main/assets/games: valid JSON, required fields, unique ids.
 Run before committing a data change:  python3 tools/check_games.py"""
-import json, pathlib, sys
+import json, pathlib, re, sys
 
 root = pathlib.Path(__file__).resolve().parent.parent / "app/src/main/assets/games"
 errors, game_ids = [], set()
+# Icon names known to the app (app/src/main/java/no/jene/hundo/ui/Icons.kt).
+ICONS = {"heart", "drop", "map", "frog", "anchor", "star"}
 for path in sorted(root.glob("*.json")):
     try:
         g = json.loads(path.read_text(encoding="utf-8"))
@@ -18,6 +20,10 @@ for path in sorted(root.glob("*.json")):
     for c in g.get("categories", []):
         if c.get("id") in cat_ids: errors.append(f"{path.name}: duplicate category id {c.get('id')}")
         cat_ids.add(c.get("id"))
+        if "icon" in c and c["icon"] not in ICONS:
+            errors.append(f"{path.name}: unknown icon '{c['icon']}' in {c.get('id')} (known: {sorted(ICONS)})")
+        if "color" in c and not re.fullmatch(r"#[0-9A-Fa-f]{6}", c["color"]):
+            errors.append(f"{path.name}: color must be #RRGGBB in {c.get('id')}")
         for it in c.get("items", []):
             total += 1
             if not it.get("id") or not it.get("name"):

@@ -183,12 +183,17 @@ private fun CategoryHeader(cat: Category, found: Set<String>, open: Boolean, onC
             Modifier.clickable(onClick = onClick).padding(horizontal = 16.dp, vertical = 12.dp),
             verticalAlignment = Alignment.CenterVertically,
         ) {
-            Text(if (open) "▾" else "▸", Modifier.padding(end = 8.dp))
+            CategoryIcon(cat, Modifier.padding(end = 12.dp))
             Text(cat.name, style = MaterialTheme.typography.titleSmall, modifier = Modifier.weight(1f))
             Text(
                 (if (complete) "✓ " else "") + stringResource(R.string.progress, done, cat.items.size),
                 style = MaterialTheme.typography.labelMedium,
                 color = if (complete) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+            Text(
+                if (open) "▾" else "▸",
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                modifier = Modifier.padding(start = 12.dp),
             )
         }
     }

@@ -12,6 +12,8 @@
     {
       "id": "hearts",
       "name": "Réceptacles de cœur",
+      "icon": "heart",
+      "color": "#E8456B",
       "items": [
         {
           "id": "heart-boss01",
@@ -83,6 +85,8 @@
     {
       "id": "power-gems",
       "name": "Gouttes de Force",
+      "icon": "drop",
+      "color": "#E53935",
       "items": [
         {
           "id": "power01",
@@ -189,6 +193,8 @@
     {
       "id": "wisdom-gems",
       "name": "Gouttes de Sagesse",
+      "icon": "drop",
+      "color": "#1E88E5",
       "items": [
         {
           "id": "wisdom01",
@@ -295,6 +301,8 @@
     {
       "id": "courage-gems",
       "name": "Gouttes de Courage",
+      "icon": "drop",
+      "color": "#43A047",
       "items": [
         {
           "id": "courage01",
@@ -401,6 +409,8 @@
     {
       "id": "treasure-maps",
       "name": "Cartes au trésor",
+      "icon": "map",
+      "color": "#A1785C",
       "items": [
         {
           "id": "map01",
@@ -562,6 +572,8 @@
     {
       "id": "golden-frogs",
       "name": "Grenouilles dorées",
+      "icon": "frog",
+      "color": "#F2B705",
       "items": [
         {
           "id": "frog-nw",

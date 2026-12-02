@@ -85,12 +85,17 @@ private fun GameCard(game: Game, done: Int, onClick: () -> Unit) {
     val total = game.itemCount
     Card(Modifier.fillMaxWidth().clickable(onClick = onClick)) {
         Column(Modifier.padding(16.dp)) {
-            Text(game.title, style = MaterialTheme.typography.titleMedium)
-            Text(
-                listOfNotNull(game.platform, game.year?.toString()).joinToString(" · "),
-                style = MaterialTheme.typography.bodySmall,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
-            )
+            Row(verticalAlignment = androidx.compose.ui.Alignment.CenterVertically) {
+                PlatformIcon(game.platform, Modifier.padding(end = 12.dp), size = 32.dp)
+                Column {
+                    Text(game.title, style = MaterialTheme.typography.titleMedium)
+                    Text(
+                        listOfNotNull(game.platform, game.year?.toString()).joinToString(" · "),
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
+                }
+            }
             Spacer(Modifier.height(12.dp))
             Row(verticalAlignment = androidx.compose.ui.Alignment.CenterVertically) {
                 LinearProgressIndicator(

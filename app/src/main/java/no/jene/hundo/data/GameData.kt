@@ -24,6 +24,10 @@ data class Game(
 data class Category(
     val id: String,
     val name: String,
+    /** Icon name (see ui/Icons.kt), e.g. "heart". Null: a star. */
+    val icon: String?,
+    /** Icon colour as 0xAARRGGBB, from "#RRGGBB" in the file. Null: the theme colour. */
+    val color: Long?,
     val items: List<Item>,
 )
 
@@ -53,6 +57,9 @@ object GameLoader {
             Category(
                 id = cat.getString("id"),
                 name = cat.getString("name"),
+                icon = cat.optString("icon").ifBlank { null },
+                color = cat.optString("color").removePrefix("#").takeIf { it.length == 6 }
+                    ?.toLongOrNull(16)?.let { it or 0xFF000000 },
                 items = (0 until itemsJson.length()).map { i ->
                     val item = itemsJson.getJSONObject(i)
                     Item(
