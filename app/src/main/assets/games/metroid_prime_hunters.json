@@ -1,0 +1,342 @@
+{
+  "id": "metroid-prime-hunters",
+  "title": "Metroid Prime Hunters",
+  "platform": "Nintendo DS",
+  "year": 2006,
+  "language": "fr",
+  "sources": [
+    "Metroid Recon (https://metroid.retropixel.net/games/mphunters/), traduit et reformulé"
+  ],
+  "categories": [
+    {
+      "id": "energy-tanks",
+      "name": "Réservoirs d'énergie",
+      "icon": "tank",
+      "color": "#F28C28",
+      "items": [
+        {
+          "id": "etank-ca1",
+          "name": "Celestial Archives – Data Shrine 01",
+          "hint": "Après l'artefact Cartograph de la salle centrale, sortez par la porte encadrée de deux piliers, suivez le tunnel extérieur et passez en Morphing Ball par l'ouverture dans le sol."
+        },
+        {
+          "id": "etank-ca2",
+          "name": "Celestial Archives – New Arrival Registration",
+          "hint": "Après l'artefact Binary Subscripture (une fois le Shock Coil obtenu) : dans le troisième silo, sur une corniche en face, à rejoindre par les rebords abîmés."
+        },
+        {
+          "id": "etank-al1",
+          "name": "Alinos – Echo Hall",
+          "hint": "Au fond de la salle, explorez les petits tunnels jusqu'à la pièce aux trois Zoomers ; leur Clé de bouclier ouvre la trappe. Au bout, tournez à droite."
+        },
+        {
+          "id": "etank-al2",
+          "name": "Alinos – Council Chamber",
+          "hint": "Juste après le Magmaul : désactivez le champ de force orange voisin et suivez le tunnel sinueux jusqu'au cul-de-sac."
+        },
+        {
+          "id": "etank-ar1",
+          "name": "Arcterra – Sic Transit",
+          "hint": "Après l'artefact Attameter de la salle centrale : alcôve à barreaux au fond, en Morphing Ball, puis saut à la bombe depuis le petit ascenseur."
+        },
+        {
+          "id": "etank-ar2",
+          "name": "Arcterra – Frost Labyrinth",
+          "hint": "Requis : Judicator. Par la porte violette de Sic Transit, montez en Morphing Ball jusqu'au coin supérieur droit, derrière trois barrières laser vertes."
+        },
+        {
+          "id": "etank-ou1",
+          "name": "Oubliette – Oubliette",
+          "hint": "Dernière salle avant le téléporteur vers l'arène finale : ouverture dans le mur à côté de la porte d'entrée, tunnels en Morphing Ball, puis téléporteur sur la plateforme flottante."
+        }
+      ]
+    },
+    {
+      "id": "missiles",
+      "name": "Extensions de missiles",
+      "icon": "missile",
+      "color": "#D84343",
+      "items": [
+        {
+          "id": "missile-ca1",
+          "name": "Celestial Archives – Data Shrine 02",
+          "hint": "Suivez Kanden dans le petit tunnel, restez en Morphing Ball et passez par l'ouverture suivante dans le mur."
+        },
+        {
+          "id": "missile-ca2",
+          "name": "Celestial Archives – Incubation Vault 03",
+          "hint": "Depuis le pont du Docking Bay, prenez la 2e plateforme mobile en partant de la droite jusqu'au téléporteur. Missile sur la corniche juste en face, un peu à droite."
+        },
+        {
+          "id": "missile-al1",
+          "name": "Alinos – Alinos Gateway",
+          "hint": "En descendant le grand escalier, traversez le lac de lave et tournez à gauche : petites niches le long du mur, accessibles en Morphing Ball depuis les gravats."
+        },
+        {
+          "id": "missile-al2",
+          "name": "Alinos – High Ground",
+          "hint": "Montez la rampe juste sous la corniche d'où Spire attaque, puis à droite en haut : le missile est au-dessus d'un champ de force au sol."
+        },
+        {
+          "id": "missile-al3",
+          "name": "Alinos – Alinos Perch",
+          "hint": "Requis : Magmaul. Désactivez le grand champ de force orange qui ferme le petit canyon ; à gauche en entrant, dans une petite alcôve."
+        },
+        {
+          "id": "missile-vd1",
+          "name": "Vesper Defense Outpost – Cortex CPU",
+          "hint": "Depuis Weapons Complex, par le tunnel dans le mur : montez à la bombe en évitant les lasers, puis redescendez vers le missile (double saut à la bombe)."
+        },
+        {
+          "id": "missile-vd2",
+          "name": "Vesper Defense Outpost – Fuel Stack",
+          "hint": "Requis : Imperialist. Après avoir activé le terminal d'arrêt dans le puits, redescendez : au bout d'une corniche sinueuse au centre."
+        },
+        {
+          "id": "missile-ar1",
+          "name": "Arcterra – Ice Hive",
+          "hint": "Requis : Judicator. Dans le long tunnel sinueux près de l'entrée (champ de force violet à un bout), petite ouverture à l'autre bout, en Morphing Ball."
+        },
+        {
+          "id": "missile-ar2",
+          "name": "Arcterra – Subterranean",
+          "hint": "Requis : Imperialist. Activez l'ascenseur en tirant sur les trois interrupteurs rouges, descendez et suivez le couloir : bien en vue."
+        }
+      ]
+    },
+    {
+      "id": "ua-expansions",
+      "name": "Extensions de munitions universelles",
+      "icon": "bolt",
+      "color": "#3FB4C6",
+      "items": [
+        {
+          "id": "ua-ca1",
+          "name": "Celestial Archives – Celestial Gateway",
+          "hint": "Requis : Battlehammer. Sous la plateforme du vaisseau, ouvrez le champ de force vert du trou au sol et descendez : parmi les gros piliers."
+        },
+        {
+          "id": "ua-ca2",
+          "name": "Celestial Archives – Data Shrine 02",
+          "hint": "Requis : Battlehammer. Ouvrez une des quatre portes vertes de la zone centrale, battez les deux Guardians : au centre de la salle."
+        },
+        {
+          "id": "ua-ca3",
+          "name": "Celestial Archives – Transfer Lock",
+          "hint": "Téléporté depuis Synergy Core : au bout de la salle étroite, détruisez le générateur de Voldrums ; l'extension est à sa place."
+        },
+        {
+          "id": "ua-ca4",
+          "name": "Celestial Archives – Docking Bay",
+          "hint": "Depuis le pont supérieur, prenez la 2e plateforme mobile en partant de la gauche : elle mène droit à l'extension, au-dessus du vide."
+        },
+        {
+          "id": "ua-al1",
+          "name": "Alinos – Magma Drop",
+          "hint": "Requis : Judicator et beaucoup d'énergie. Dans les tunnels souterrains de High Ground, ouvrez le champ de force violet au sol et plongez en Morphing Ball dans la lave."
+        },
+        {
+          "id": "ua-al2",
+          "name": "Alinos – Processor Core",
+          "hint": "Requis : Magmaul. Après les artefacts Attameter et Cartograph, sortez de Council Chamber par la porte haute ; sautez sur la plateforme puis sur la corniche de gauche en face."
+        },
+        {
+          "id": "ua-vd1",
+          "name": "Vesper Defense Outpost – Compression Chamber",
+          "hint": "Requis : Battlehammer. Depuis Cortex CPU, tunnel perpendiculaire près du missile ; à l'étage, ouvrez les champs de force verts et trouvez l'interrupteur qui libère la colonne du niveau inférieur."
+        },
+        {
+          "id": "ua-vd2",
+          "name": "Vesper Defense Outpost – Stasis Bunker",
+          "hint": "Après la Clé de bouclier de l'artefact Cartograph : montez sur une corniche latérale et passez de l'autre côté du tuyau d'échappement."
+        },
+        {
+          "id": "ua-ar1",
+          "name": "Arcterra – Ice Hive n°1",
+          "hint": "Requis : Judicator. Juste après l'avoir obtenu, ouvrez le champ violet voisin, traversez le pont de glace, à droite au bout : alcôve derrière un petit champ violet."
+        },
+        {
+          "id": "ua-ar2",
+          "name": "Arcterra – Ice Hive n°2",
+          "hint": "Requis : Judicator. Dans la salle de la grande porte blindée, derrière le champ de force violet le long du mur."
+        },
+        {
+          "id": "ua-ar3",
+          "name": "Arcterra – Sanctorus",
+          "hint": "Requis : Imperialist. Par la porte rouge de Fault Line puis le haut de Frost Labyrinth ; faites le tour par la gauche du chemin circulaire."
+        },
+        {
+          "id": "ua-ar4",
+          "name": "Arcterra – Drip Moat",
+          "hint": "Requis : Imperialist. Activez le téléporteur du pont du vaisseau, revenez à Arcterra Gateway et prenez le tremplin : juste sous la plateforme mobile du long tunnel."
+        }
+      ]
+    },
+    {
+      "id": "weapons",
+      "name": "Armes",
+      "icon": "beam",
+      "color": "#8E6BD6",
+      "items": [
+        {
+          "id": "weapon-battlehammer",
+          "name": "Vesper Defense Outpost – Cortex CPU (Battlehammer)",
+          "hint": "Au sommet du puits aux lasers verts (tremplin en Morphing Ball), petite salle : scannez l'objet central puis les quatre interrupteurs spectraux."
+        },
+        {
+          "id": "weapon-judicator",
+          "name": "Arcterra – Ice Hive (Judicator)",
+          "hint": "Derrière la grande porte blindée : scannez l'objet à lueur bleue pour faire pivoter les plateformes, puis montez en Morphing Ball jusqu'à la corniche."
+        },
+        {
+          "id": "weapon-voltdriver",
+          "name": "Celestial Archives – Data Shrine 02 (Volt Driver)",
+          "hint": "Requis : Battlehammer. Après les deux Guardians de la zone centrale, sautez par la plateforme flottante vers l'ouverture étroite du mur."
+        },
+        {
+          "id": "weapon-shockcoil",
+          "name": "Celestial Archives – Incubation Vault 02 (Shock Coil)",
+          "hint": "Après l'artefact Attameter d'Incubation Vault 01, prenez le téléporteur près de la cuve et descendez au fond de la salle."
+        },
+        {
+          "id": "weapon-magmaul",
+          "name": "Alinos – Council Chamber (Magmaul)",
+          "hint": "Requis : Judicator. Par High Ground (champ violet, porte violette) jusqu'à Alinos Perch ; battez les trois Guardians puis le Fire Spawn au Judicator."
+        },
+        {
+          "id": "weapon-imperialist",
+          "name": "Arcterra – Fault Line (Imperialist)",
+          "hint": "Requis : Magmaul. Porte orange au coin de Sic Transit ; détruisez les Quadtroids puis battez l'Arctic Spawn au Magmaul."
+        }
+      ]
+    },
+    {
+      "id": "artifacts",
+      "name": "Artefacts alimbiques",
+      "icon": "crystal",
+      "color": "#4FA35A",
+      "items": [
+        {
+          "id": "artifact-ca1-cartograph",
+          "name": "Celestial Archives 1 – Cartograph (Data Shrine 01)",
+          "hint": "Scannez le bouclier central, survivez aux vagues de Psycho Bits et prenez la Clé de bouclier."
+        },
+        {
+          "id": "artifact-ca1-attameter",
+          "name": "Celestial Archives 1 – Attameter (Data Shrine 03)",
+          "hint": "Battez Kanden et utilisez sa Clé de bouclier ; artefact dans une petite alcôve."
+        },
+        {
+          "id": "artifact-ca1-binary",
+          "name": "Celestial Archives 1 – Binary Subscripture (Synergy Core)",
+          "hint": "Dans la petite salle scellée, tirez sur les quatre capsules bleues près des portes pour faire apparaître la clé."
+        },
+        {
+          "id": "artifact-ca2-cartograph",
+          "name": "Celestial Archives 2 – Cartograph (Docking Bay)",
+          "hint": "Requis : Volt Driver (téléporteur de Synergy Core vers Transfer Lock). Prenez la clé puis rejoignez l'artefact au-dessus du vide par les plateformes mobiles."
+        },
+        {
+          "id": "artifact-ca2-attameter",
+          "name": "Celestial Archives 2 – Attameter (Incubation Vault 01)",
+          "hint": "Depuis le pont du Docking Bay, plateforme la plus à gauche jusqu'au téléporteur ; longue ascension, battez les ennemis et le trio de Guardians pour activer les téléporteurs."
+        },
+        {
+          "id": "artifact-ca2-binary",
+          "name": "Celestial Archives 2 – Binary Subscripture (New Arrival Registration)",
+          "hint": "Requis : Shock Coil. Téléporteur derrière le champ de force bleu d'Incubation Vault 03 ; descendez par les plateformes jusqu'à la grande alcôve."
+        },
+        {
+          "id": "artifact-al1-cartograph",
+          "name": "Alinos 1 – Cartograph (Echo Hall)",
+          "hint": "Au fond de la salle, ouverture étroite dans le mur ; suivez les tunnels (en passant par le Réservoir d'énergie)."
+        },
+        {
+          "id": "artifact-al1-attameter",
+          "name": "Alinos 1 – Attameter (Elder Passage)",
+          "hint": "Sous la corniche de Spire à High Ground, prenez la seule porte accessible ; repoussez Spire puis scannez l'interrupteur."
+        },
+        {
+          "id": "artifact-al1-binary",
+          "name": "Alinos 1 – Binary Subscripture (High Ground)",
+          "hint": "Battez Spire à High Ground pour obtenir la Clé de bouclier."
+        },
+        {
+          "id": "artifact-al2-attameter",
+          "name": "Alinos 2 – Attameter (Council Chamber)",
+          "hint": "Requis : Magmaul. Désactivez les champs orange près du lac de lave ; petite salle à deux champs de force, éliminez les Petrasyl puis scannez."
+        },
+        {
+          "id": "artifact-al2-cartograph",
+          "name": "Alinos 2 – Cartograph (Crash Site)",
+          "hint": "Requis : Magmaul. Depuis Alinos Perch, grotte endommagée : clé sur un pilier en ruine, à faire tomber en détruisant le Blastcap voisin."
+        },
+        {
+          "id": "artifact-al2-binary",
+          "name": "Alinos 2 – Binary Subscripture (Piston Cave)",
+          "hint": "L'objet le plus difficile du jeu : au bout de la caverne aux pistons, avancez au bon moment pour ne pas être écrasé."
+        },
+        {
+          "id": "artifact-vd1-attameter",
+          "name": "Vesper Defense Outpost 1 – Attameter (Weapons Complex)",
+          "hint": "Grande salle à deux générateurs de Psycho Bits : détruisez-les ainsi que les ennemis restants."
+        },
+        {
+          "id": "artifact-vd1-binary",
+          "name": "Vesper Defense Outpost 1 – Binary Subscripture (Compression Chamber)",
+          "hint": "Requis : Battlehammer. Depuis Cortex CPU, tunnel perpendiculaire près du missile ; propulsé vers la salle supérieure."
+        },
+        {
+          "id": "artifact-vd1-cartograph",
+          "name": "Vesper Defense Outpost 1 – Cartograph (Weapons Complex)",
+          "hint": "Requis : Battlehammer. Passez le champ de force vert de Weapons Complex et continuez."
+        },
+        {
+          "id": "artifact-vd2-cartograph",
+          "name": "Vesper Defense Outpost 2 – Cartograph (Stasis Bunker)",
+          "hint": "Requis : Imperialist. Porte rouge au fond de Weapons Complex ; prenez vite la clé dans la petite sortie près de la chambre de stase (sinon, réactivez le terminal)."
+        },
+        {
+          "id": "artifact-vd2-attameter",
+          "name": "Vesper Defense Outpost 2 – Attameter (Stasis Bunker)",
+          "hint": "Juste après le Cartograph : battez les Guardians qui sortent de stase."
+        },
+        {
+          "id": "artifact-vd2-binary",
+          "name": "Vesper Defense Outpost 2 – Binary Subscripture (Fuel Stack)",
+          "hint": "Après les deux premiers : par l'ascenseur Ascension, coupez le débordement du puits, puis trouvez le terminal qui ouvre la porte voisine."
+        },
+        {
+          "id": "artifact-ar1-attameter",
+          "name": "Arcterra 1 – Attameter (Sic Transit)",
+          "hint": "Battez Noxus (en combat contre Trace) pour sécuriser la zone ; artefact dans la salle centrale."
+        },
+        {
+          "id": "artifact-ar1-cartograph",
+          "name": "Arcterra 1 – Cartograph (Ice Hive)",
+          "hint": "Requis : Judicator. En sortant de la salle du Judicator par le champ violet."
+        },
+        {
+          "id": "artifact-ar1-binary",
+          "name": "Arcterra 1 – Binary Subscripture (Frost Labyrinth)",
+          "hint": "Requis : Judicator. Par la porte violette de Sic Transit, tunnels en Morphing Ball."
+        },
+        {
+          "id": "artifact-ar2-attameter",
+          "name": "Arcterra 2 – Attameter (Fault Line)",
+          "hint": "Requis : Imperialist. Tirez sur l'interrupteur rouge au-dessus pour faire descendre une plateforme mobile."
+        },
+        {
+          "id": "artifact-ar2-binary",
+          "name": "Arcterra 2 – Binary Subscripture (Sanctorus)",
+          "hint": "Requis : Imperialist et Attameter. Porte rouge de Fault Line, puis Frost Labyrinth jusqu'au Sanctorus."
+        },
+        {
+          "id": "artifact-ar2-cartograph",
+          "name": "Arcterra 2 – Cartograph (Subterranean)",
+          "hint": "Requis : Imperialist. Ascenseur activé par les trois interrupteurs rouges, puis le long couloir."
+        }
+      ]
+    }
+  ]
+}

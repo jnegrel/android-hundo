@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <!-- generic game cartridge with a label (hole), used for cartridge home consoles -->
+    <path android:fillColor="#FF000000" android:fillType="evenOdd"
+        android:pathData="M5,2.5H19V16L17,18V21.5H7V18L5,16Z M8,5.5V12.5H16V5.5Z M9,18.5h1.2v2H9Z M11.4,18.5h1.2v2h-1.2Z M13.8,18.5H15v2h-1.2Z" />
+</vector>

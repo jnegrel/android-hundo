@@ -1,0 +1,784 @@
+{
+  "id": "zelda-ocarina-of-time",
+  "title": "The Legend of Zelda: Ocarina of Time",
+  "platform": "Nintendo 64",
+  "year": 1998,
+  "language": "fr",
+  "sources": [
+    "Puissance-Zelda (https://www.puissance-zelda.com/5-Ocarina_of_Time/solution), indices reformulés"
+  ],
+  "categories": [
+    {
+      "id": "gold-skulltulas",
+      "name": "Skulltulas d'or",
+      "icon": "spider",
+      "color": "#E0A800",
+      "items": [
+        {
+          "id": "gs-kokiri-1",
+          "name": "Forêt Kokiri – cabane des Je-Sais-Tout",
+          "hint": "Enfant (de nuit) : derrière la cabane des frères Je-Sais-Tout."
+        },
+        {
+          "id": "gs-kokiri-2",
+          "name": "Forêt Kokiri – trou à haricot",
+          "hint": "Enfant : videz un flacon d'insectes sur le carré de terre près de la boutique."
+        },
+        {
+          "id": "gs-field-1",
+          "name": "Plaine d'Hyrule – passage près de Cocorico",
+          "hint": "Enfant : dans un passage secret pas loin du Village Cocorico."
+        },
+        {
+          "id": "gs-field-2",
+          "name": "Plaine d'Hyrule – passage près de la Vallée Gerudo",
+          "hint": "Enfant : dans un passage secret près de l'entrée de la Vallée Gerudo."
+        },
+        {
+          "id": "gs-lonlon-1",
+          "name": "Ranch Lonlon – arbre derrière la maison",
+          "hint": "Enfant : roulade contre l'arbre derrière la maison."
+        },
+        {
+          "id": "gs-lonlon-2",
+          "name": "Ranch Lonlon – volets de Malon",
+          "hint": "Enfant (de nuit) : sur les volets de la chambre de Malon."
+        },
+        {
+          "id": "gs-lonlon-3",
+          "name": "Ranch Lonlon – derrière l'enclos",
+          "hint": "Enfant (de nuit) : derrière l'enclos des chevaux."
+        },
+        {
+          "id": "gs-lonlon-4",
+          "name": "Ranch Lonlon – mur près de la tour",
+          "hint": "Enfant : sur le mur, près de la petite tour du ranch."
+        },
+        {
+          "id": "gs-kakariko-1",
+          "name": "Village Cocorico – maison en chantier",
+          "hint": "Enfant (de nuit) : sur la maison en construction."
+        },
+        {
+          "id": "gs-kakariko-2",
+          "name": "Village Cocorico – maison des Skulltulas",
+          "hint": "Enfant (de nuit) : sur le mur de la maison des Skulltulas."
+        },
+        {
+          "id": "gs-kakariko-3",
+          "name": "Village Cocorico – tour de guet",
+          "hint": "Enfant (de nuit) : tout en haut de la tour de guet."
+        },
+        {
+          "id": "gs-kakariko-4",
+          "name": "Village Cocorico – arbre de l'entrée",
+          "hint": "Enfant (de nuit) : dans l'arbre à l'entrée du village."
+        },
+        {
+          "id": "gs-kakariko-5",
+          "name": "Village Cocorico – maison près du Chemin du Péril",
+          "hint": "Enfant (de nuit) : sur la maison voisine de la porte du Chemin du Péril."
+        },
+        {
+          "id": "gs-graveyard-1",
+          "name": "Cimetière – trou à haricot",
+          "hint": "Enfant : insectes sur le carré de terre fertile."
+        },
+        {
+          "id": "gs-graveyard-2",
+          "name": "Cimetière – mur près de chez Igor",
+          "hint": "Enfant (de nuit) : sur le mur à droite de la cabane du fossoyeur."
+        },
+        {
+          "id": "gs-market-1",
+          "name": "Place du Marché – maison aux jarres",
+          "hint": "Enfant (de nuit) : sur une façade avec des jarres, non loin d'un garde."
+        },
+        {
+          "id": "gs-castle-1",
+          "name": "Château d'Hyrule – arbre du hibou",
+          "hint": "Enfant : roulade contre l'arbre où se perche le hibou."
+        },
+        {
+          "id": "gs-castle-2",
+          "name": "Château d'Hyrule – arbre de l'angle",
+          "hint": "Enfant : après le ruisseau devant le château, jouez le Chant des Tempêtes près de l'arbre dans l'angle."
+        },
+        {
+          "id": "gs-lostwoods-1",
+          "name": "Bois Perdus – trou à haricot n°1",
+          "hint": "Enfant : insectes sur l'un des deux carrés de terre fertile."
+        },
+        {
+          "id": "gs-lostwoods-2",
+          "name": "Bois Perdus – trou à haricot n°2",
+          "hint": "Enfant : insectes sur l'autre carré de terre fertile."
+        },
+        {
+          "id": "gs-dmtrail-1",
+          "name": "Chemin du Péril – passage muré",
+          "hint": "Enfant : bombe sur l'entrée bouchée près des Araknons rouges."
+        },
+        {
+          "id": "gs-dmtrail-2",
+          "name": "Chemin du Péril – trou à haricot",
+          "hint": "Enfant : insectes sur le carré de terre près de la Caverne Dodongo."
+        },
+        {
+          "id": "gs-goron-1",
+          "name": "Village Goron – salle aux rochers",
+          "hint": "Enfant : dans une caisse de la salle remplie de rochers."
+        },
+        {
+          "id": "gs-crater-1",
+          "name": "Cratère du Péril – caisse de l'entrée",
+          "hint": "Enfant : cassez la caisse à l'entrée."
+        },
+        {
+          "id": "gs-crater-2",
+          "name": "Cratère du Péril – trou à haricot",
+          "hint": "Enfant : insectes sur le carré fertile (accessible par le Boléro du Feu)."
+        },
+        {
+          "id": "gs-zriver-1",
+          "name": "Fleuve Zora – arbre avant les rochers",
+          "hint": "Enfant : roulade contre l'arbre juste avant les rochers qui barrent la route."
+        },
+        {
+          "id": "gs-zriver-2",
+          "name": "Fleuve Zora – échelle près de la cascade",
+          "hint": "Enfant (de nuit) : sur l'échelle près de la cascade."
+        },
+        {
+          "id": "gs-zfountain-1",
+          "name": "Fontaine Zora – arbre de la presqu'île",
+          "hint": "Enfant : roulade contre l'arbre de la petite presqu'île."
+        },
+        {
+          "id": "gs-zfountain-2",
+          "name": "Fontaine Zora – mur est",
+          "hint": "Enfant (de nuit) : sur la paroi côté est."
+        },
+        {
+          "id": "gs-lake-1",
+          "name": "Lac Hylia – trou à haricot",
+          "hint": "Enfant : insectes sur le carré de terre fertile."
+        },
+        {
+          "id": "gs-lake-2",
+          "name": "Lac Hylia – îlot aux deux piliers",
+          "hint": "Enfant (de nuit) : sur le petit îlot entre deux piliers."
+        },
+        {
+          "id": "gs-lake-3",
+          "name": "Lac Hylia – derrière le laboratoire",
+          "hint": "Enfant (de nuit) : à l'arrière du laboratoire."
+        },
+        {
+          "id": "gs-gvalley-1",
+          "name": "Vallée Gerudo – trou à haricot",
+          "hint": "Enfant : insectes sur le carré de terre fertile."
+        },
+        {
+          "id": "gs-gvalley-2",
+          "name": "Vallée Gerudo – à droite du pont",
+          "hint": "Enfant (de nuit) : à droite du pont."
+        },
+        {
+          "id": "gs-colossus-1",
+          "name": "Colosse du Désert – trou à haricot",
+          "hint": "Enfant : insectes sur le carré de terre fertile."
+        },
+        {
+          "id": "gs-kokiri-3",
+          "name": "Forêt Kokiri – maison des jumelles",
+          "hint": "Adulte (de nuit) : sur la maison des jumelles."
+        },
+        {
+          "id": "gs-lostwoods-3",
+          "name": "Bosquet Sacré – paroi est",
+          "hint": "Adulte (de nuit) : contre la paroi est (à gauche de l'écran) du Bosquet Sacré."
+        },
+        {
+          "id": "gs-lostwoods-4",
+          "name": "Bois Perdus – plante du haricot",
+          "hint": "Adulte (de nuit) : grimpez sur la plante du haricot magique."
+        },
+        {
+          "id": "gs-kakariko-6",
+          "name": "Village Cocorico – toit de la maison d'Impa",
+          "hint": "Adulte (de nuit) : en haut de la maison d'Impa."
+        },
+        {
+          "id": "gs-zriver-3",
+          "name": "Fleuve Zora – grotte du rocher",
+          "hint": "Adulte : sur les hauteurs du début, faites sauter le gros rocher et descendez dans le passage."
+        },
+        {
+          "id": "gs-zriver-4",
+          "name": "Fleuve Zora – paroi après le pont",
+          "hint": "Adulte (de nuit) : en allant vers le Domaine Zora, juste après le pont, en hauteur à droite."
+        },
+        {
+          "id": "gs-zdomain-1",
+          "name": "Domaine Zora – haut de la cascade gelée",
+          "hint": "Adulte : au sommet de la cascade gelée."
+        },
+        {
+          "id": "gs-zfountain-3",
+          "name": "Fontaine Zora – trou sous le rocher",
+          "hint": "Adulte (de nuit) : dégagez le gros rocher devant la fontaine de la Grande Fée, descendez, battez les ennemis : elle est au fond."
+        },
+        {
+          "id": "gs-lake-4",
+          "name": "Lac Hylia – arbre mort",
+          "hint": "Adulte (de nuit) : au sommet de l'arbre mort au centre du lac."
+        },
+        {
+          "id": "gs-lake-5",
+          "name": "Lac Hylia – caisse du laboratoire",
+          "hint": "Adulte : au fond du bassin du laboratoire (Tunique Zora et Bottes de Plomb), roulade contre la caisse immergée."
+        },
+        {
+          "id": "gs-dmtrail-3",
+          "name": "Chemin du Péril – près du Village Goron",
+          "hint": "Adulte (de nuit) : près du Village Goron, là où poussait le chou-péteur qui a ouvert la Caverne Dodongo."
+        },
+        {
+          "id": "gs-dmtrail-4",
+          "name": "Chemin du Péril – derrière un rocher",
+          "hint": "Adulte (de nuit) : derrière un rocher au début du chemin."
+        },
+        {
+          "id": "gs-goron-2",
+          "name": "Village Goron – plateforme centrale",
+          "hint": "Adulte (de nuit) : sur la face cachée de la plateforme centrale, à attraper au grappin."
+        },
+        {
+          "id": "gs-gvalley-3",
+          "name": "Vallée Gerudo – derrière la tente",
+          "hint": "Adulte (de nuit) : derrière la tente."
+        },
+        {
+          "id": "gs-gvalley-4",
+          "name": "Vallée Gerudo – arche de pierre",
+          "hint": "Adulte (de nuit) : sous l'arche rocheuse."
+        },
+        {
+          "id": "gs-gfortress-1",
+          "name": "Forteresse Gerudo – mur de la forteresse",
+          "hint": "Adulte (de nuit) : en escaladant la forteresse, sur un mur."
+        },
+        {
+          "id": "gs-gfortress-2",
+          "name": "Forteresse Gerudo – cible de l'archerie",
+          "hint": "Adulte (de nuit) : sur une cible du stand d'archerie à cheval."
+        },
+        {
+          "id": "gs-wasteland-1",
+          "name": "Désert Hanté – cabane",
+          "hint": "Adulte : dans la petite cabane au milieu du désert."
+        },
+        {
+          "id": "gs-colossus-2",
+          "name": "Colosse du Désert – plante du haricot",
+          "hint": "Adulte (de nuit) : grimpez sur la plante du haricot magique."
+        },
+        {
+          "id": "gs-colossus-3",
+          "name": "Colosse du Désert – palmier",
+          "hint": "Adulte (de nuit) : sur un palmier près de l'oasis."
+        },
+        {
+          "id": "gs-ganon-1",
+          "name": "Château de Ganon – extérieur",
+          "hint": "Adulte : sur un mur au nord-est, à la sortie du château."
+        },
+        {
+          "id": "gs-deku-1",
+          "name": "Arbre Mojo n°1",
+          "hint": "Donjon : 4 Skulltulas d'or dans Arbre Mojo. Une est cachée derrière un mur à faire sauter à la bombe."
+        },
+        {
+          "id": "gs-deku-2",
+          "name": "Arbre Mojo n°2",
+          "hint": "Donjon : 4 Skulltulas d'or dans Arbre Mojo. Une est cachée derrière un mur à faire sauter à la bombe."
+        },
+        {
+          "id": "gs-deku-3",
+          "name": "Arbre Mojo n°3",
+          "hint": "Donjon : 4 Skulltulas d'or dans Arbre Mojo. Une est cachée derrière un mur à faire sauter à la bombe."
+        },
+        {
+          "id": "gs-deku-4",
+          "name": "Arbre Mojo n°4",
+          "hint": "Donjon : 4 Skulltulas d'or dans Arbre Mojo. Une est cachée derrière un mur à faire sauter à la bombe."
+        },
+        {
+          "id": "gs-dodongo-1",
+          "name": "Caverne Dodongo n°1",
+          "hint": "Donjon : 5 Skulltulas d'or dans Caverne Dodongo. Une n'est accessible qu'avec le Chant de l'Épouvantail."
+        },
+        {
+          "id": "gs-dodongo-2",
+          "name": "Caverne Dodongo n°2",
+          "hint": "Donjon : 5 Skulltulas d'or dans Caverne Dodongo. Une n'est accessible qu'avec le Chant de l'Épouvantail."
+        },
+        {
+          "id": "gs-dodongo-3",
+          "name": "Caverne Dodongo n°3",
+          "hint": "Donjon : 5 Skulltulas d'or dans Caverne Dodongo. Une n'est accessible qu'avec le Chant de l'Épouvantail."
+        },
+        {
+          "id": "gs-dodongo-4",
+          "name": "Caverne Dodongo n°4",
+          "hint": "Donjon : 5 Skulltulas d'or dans Caverne Dodongo. Une n'est accessible qu'avec le Chant de l'Épouvantail."
+        },
+        {
+          "id": "gs-dodongo-5",
+          "name": "Caverne Dodongo n°5",
+          "hint": "Donjon : 5 Skulltulas d'or dans Caverne Dodongo. Une n'est accessible qu'avec le Chant de l'Épouvantail."
+        },
+        {
+          "id": "gs-jabu-1",
+          "name": "Ventre de Jabu-Jabu n°1",
+          "hint": "Donjon : 4 Skulltulas d'or dans Ventre de Jabu-Jabu."
+        },
+        {
+          "id": "gs-jabu-2",
+          "name": "Ventre de Jabu-Jabu n°2",
+          "hint": "Donjon : 4 Skulltulas d'or dans Ventre de Jabu-Jabu."
+        },
+        {
+          "id": "gs-jabu-3",
+          "name": "Ventre de Jabu-Jabu n°3",
+          "hint": "Donjon : 4 Skulltulas d'or dans Ventre de Jabu-Jabu."
+        },
+        {
+          "id": "gs-jabu-4",
+          "name": "Ventre de Jabu-Jabu n°4",
+          "hint": "Donjon : 4 Skulltulas d'or dans Ventre de Jabu-Jabu."
+        },
+        {
+          "id": "gs-spirit-child-1",
+          "name": "Temple de l'Esprit (enfant) n°1",
+          "hint": "Donjon : 3 Skulltulas d'or dans Temple de l'Esprit. Partie du temple accessible à Link enfant."
+        },
+        {
+          "id": "gs-spirit-child-2",
+          "name": "Temple de l'Esprit (enfant) n°2",
+          "hint": "Donjon : 3 Skulltulas d'or dans Temple de l'Esprit. Partie du temple accessible à Link enfant."
+        },
+        {
+          "id": "gs-spirit-child-3",
+          "name": "Temple de l'Esprit (enfant) n°3",
+          "hint": "Donjon : 3 Skulltulas d'or dans Temple de l'Esprit. Partie du temple accessible à Link enfant."
+        },
+        {
+          "id": "gs-forest-1",
+          "name": "Temple de la Forêt n°1",
+          "hint": "Donjon : 5 Skulltulas d'or dans Temple de la Forêt."
+        },
+        {
+          "id": "gs-forest-2",
+          "name": "Temple de la Forêt n°2",
+          "hint": "Donjon : 5 Skulltulas d'or dans Temple de la Forêt."
+        },
+        {
+          "id": "gs-forest-3",
+          "name": "Temple de la Forêt n°3",
+          "hint": "Donjon : 5 Skulltulas d'or dans Temple de la Forêt."
+        },
+        {
+          "id": "gs-forest-4",
+          "name": "Temple de la Forêt n°4",
+          "hint": "Donjon : 5 Skulltulas d'or dans Temple de la Forêt."
+        },
+        {
+          "id": "gs-forest-5",
+          "name": "Temple de la Forêt n°5",
+          "hint": "Donjon : 5 Skulltulas d'or dans Temple de la Forêt."
+        },
+        {
+          "id": "gs-fire-1",
+          "name": "Temple du Feu n°1",
+          "hint": "Donjon : 5 Skulltulas d'or dans Temple du Feu."
+        },
+        {
+          "id": "gs-fire-2",
+          "name": "Temple du Feu n°2",
+          "hint": "Donjon : 5 Skulltulas d'or dans Temple du Feu."
+        },
+        {
+          "id": "gs-fire-3",
+          "name": "Temple du Feu n°3",
+          "hint": "Donjon : 5 Skulltulas d'or dans Temple du Feu."
+        },
+        {
+          "id": "gs-fire-4",
+          "name": "Temple du Feu n°4",
+          "hint": "Donjon : 5 Skulltulas d'or dans Temple du Feu."
+        },
+        {
+          "id": "gs-fire-5",
+          "name": "Temple du Feu n°5",
+          "hint": "Donjon : 5 Skulltulas d'or dans Temple du Feu."
+        },
+        {
+          "id": "gs-ice-1",
+          "name": "Caverne Polaire n°1",
+          "hint": "Donjon : 3 Skulltulas d'or dans Caverne Polaire."
+        },
+        {
+          "id": "gs-ice-2",
+          "name": "Caverne Polaire n°2",
+          "hint": "Donjon : 3 Skulltulas d'or dans Caverne Polaire."
+        },
+        {
+          "id": "gs-ice-3",
+          "name": "Caverne Polaire n°3",
+          "hint": "Donjon : 3 Skulltulas d'or dans Caverne Polaire."
+        },
+        {
+          "id": "gs-water-1",
+          "name": "Temple de l'Eau n°1",
+          "hint": "Donjon : 5 Skulltulas d'or dans Temple de l'Eau. Pour l'une d'elles, frappez le diamant à travers une grille pour l'ouvrir."
+        },
+        {
+          "id": "gs-water-2",
+          "name": "Temple de l'Eau n°2",
+          "hint": "Donjon : 5 Skulltulas d'or dans Temple de l'Eau. Pour l'une d'elles, frappez le diamant à travers une grille pour l'ouvrir."
+        },
+        {
+          "id": "gs-water-3",
+          "name": "Temple de l'Eau n°3",
+          "hint": "Donjon : 5 Skulltulas d'or dans Temple de l'Eau. Pour l'une d'elles, frappez le diamant à travers une grille pour l'ouvrir."
+        },
+        {
+          "id": "gs-water-4",
+          "name": "Temple de l'Eau n°4",
+          "hint": "Donjon : 5 Skulltulas d'or dans Temple de l'Eau. Pour l'une d'elles, frappez le diamant à travers une grille pour l'ouvrir."
+        },
+        {
+          "id": "gs-water-5",
+          "name": "Temple de l'Eau n°5",
+          "hint": "Donjon : 5 Skulltulas d'or dans Temple de l'Eau. Pour l'une d'elles, frappez le diamant à travers une grille pour l'ouvrir."
+        },
+        {
+          "id": "gs-well-1",
+          "name": "Puits n°1",
+          "hint": "Donjon : 3 Skulltulas d'or dans Puits."
+        },
+        {
+          "id": "gs-well-2",
+          "name": "Puits n°2",
+          "hint": "Donjon : 3 Skulltulas d'or dans Puits."
+        },
+        {
+          "id": "gs-well-3",
+          "name": "Puits n°3",
+          "hint": "Donjon : 3 Skulltulas d'or dans Puits."
+        },
+        {
+          "id": "gs-shadow-1",
+          "name": "Temple de l'Ombre n°1",
+          "hint": "Donjon : 5 Skulltulas d'or dans Temple de l'Ombre."
+        },
+        {
+          "id": "gs-shadow-2",
+          "name": "Temple de l'Ombre n°2",
+          "hint": "Donjon : 5 Skulltulas d'or dans Temple de l'Ombre."
+        },
+        {
+          "id": "gs-shadow-3",
+          "name": "Temple de l'Ombre n°3",
+          "hint": "Donjon : 5 Skulltulas d'or dans Temple de l'Ombre."
+        },
+        {
+          "id": "gs-shadow-4",
+          "name": "Temple de l'Ombre n°4",
+          "hint": "Donjon : 5 Skulltulas d'or dans Temple de l'Ombre."
+        },
+        {
+          "id": "gs-shadow-5",
+          "name": "Temple de l'Ombre n°5",
+          "hint": "Donjon : 5 Skulltulas d'or dans Temple de l'Ombre."
+        },
+        {
+          "id": "gs-spirit-adult-1",
+          "name": "Temple de l'Esprit (adulte) n°1",
+          "hint": "Donjon : 2 Skulltulas d'or dans Temple de l'Esprit."
+        },
+        {
+          "id": "gs-spirit-adult-2",
+          "name": "Temple de l'Esprit (adulte) n°2",
+          "hint": "Donjon : 2 Skulltulas d'or dans Temple de l'Esprit."
+        }
+      ]
+    },
+    {
+      "id": "heart-pieces",
+      "name": "Quarts de cœur",
+      "icon": "heart-piece",
+      "color": "#E8456B",
+      "items": [
+        {
+          "id": "piece-01",
+          "name": "Place du Marché – chien perdu",
+          "hint": "De nuit, ramenez le petit chien blanc (derrière l'étal à gauche du pont-levis) à sa maîtresse, dans la maison la plus à droite de la rue d'en face."
+        },
+        {
+          "id": "piece-02",
+          "name": "Bois Perdus – Skull Kids musiciens",
+          "hint": "Requis : Ocarina. À droite de l'entrée, descendez l'échelle et répétez les airs des deux Skull Kids depuis la souche."
+        },
+        {
+          "id": "piece-03",
+          "name": "Bois Perdus – Chant de Saria",
+          "hint": "Requis : Chant de Saria. À gauche de l'entrée, depuis la souche face au Skull Kid, jouez le Chant de Saria."
+        },
+        {
+          "id": "piece-04",
+          "name": "Ranch Lonlon – tour du fond",
+          "hint": "Dans la tour derrière l'enclos, déplacez les caisses pour dégager un passage : il est sur une botte de foin."
+        },
+        {
+          "id": "piece-05",
+          "name": "Cimetière – fouilles d'Igor",
+          "hint": "Requis : rubis. De nuit (attendez la tombée de la nuit hors du village), payez Igor 10 rubis pour creuser dans la terre meuble jusqu'à ce qu'il le déterre."
+        },
+        {
+          "id": "piece-06",
+          "name": "Cimetière – tombe du Chant du Soleil",
+          "hint": "Requis : Chant du Soleil. Tirez la 4e tombe de la 2e rangée, battez l'Effroi et jouez le Chant du Soleil devant le mur."
+        },
+        {
+          "id": "piece-07",
+          "name": "Chemin du Péril – au-dessus de la Caverne Dodongo",
+          "hint": "Requis : haricot magique (ou Bracelet de Force et un salto risqué). Plantez le haricot enfant, revenez adulte et prenez la feuille."
+        },
+        {
+          "id": "piece-08",
+          "name": "Village Goron – jarre tournante",
+          "hint": "Requis : Bâton Mojo, bombes ou chou-péteur. Allumez toutes les torches du rez-de-chaussée, puis lancez une bombe dans la jarre centrale depuis l'étage."
+        },
+        {
+          "id": "piece-09",
+          "name": "Village Cocorico – enclos des cocottes",
+          "hint": "Laissez Gaboera vous déposer depuis le sommet du Mont du Péril, descendez sur le toit de l'enclos et entrez par le haut."
+        },
+        {
+          "id": "piece-10",
+          "name": "Fleuve Zora – premier quart",
+          "hint": "Requis : une cocotte. Planez avec la cocotte jusqu'à la plateforme du premier quart que vous voyez sur le chemin du Domaine Zora."
+        },
+        {
+          "id": "piece-11",
+          "name": "Fleuve Zora – près du Domaine Zora",
+          "hint": "Requis : une cocotte. À l'entrée du Domaine Zora, montez en hauteur et planez jusqu'au quart à gauche."
+        },
+        {
+          "id": "piece-12",
+          "name": "Domaine Zora – torches",
+          "hint": "Requis : Bâtons Mojo. Allumez toutes les torches du domaine (près du roi, devant la boutique, autour du bassin, derrière la cascade) avant que le bâton s'éteigne."
+        },
+        {
+          "id": "piece-13",
+          "name": "Lac Hylia – étang de pêche",
+          "hint": "Requis : 20 rubis. Enfant, pêchez un poisson de 10 livres ou plus (souvent près de la souche centrale)."
+        },
+        {
+          "id": "piece-14",
+          "name": "Plaine d'Hyrule – Peste Mojo",
+          "hint": "Requis : bombes et 10 rubis. Près de la sortie du Lac Hylia, bombe au sol dans l'enclos de barrières : la Peste Mojo de la grotte le vend."
+        },
+        {
+          "id": "piece-15",
+          "name": "Vallée Gerudo – caisse sur la corniche",
+          "hint": "Requis : une cocotte. Planez jusqu'à la caisse sur la corniche en contrebas du mur d'en face et cassez-la d'une roulade."
+        },
+        {
+          "id": "piece-16",
+          "name": "Vallée Gerudo – derrière la cascade",
+          "hint": "Requis : une cocotte (ou un haricot, adulte). En bas du ravin, montez l'échelle cachée derrière la cascade."
+        },
+        {
+          "id": "piece-17",
+          "name": "Place du Marché – Bowling Teigneux",
+          "hint": "Requis : 10 rubis par partie. Gagnez deux fois au Bowling Teigneux (1re victoire : Missiles Teigneux)."
+        },
+        {
+          "id": "piece-18",
+          "name": "Cimetière – caisse en hauteur",
+          "hint": "Requis : haricot magique. Adulte, prenez la feuille plantée enfant et cassez la caisse au sommet d'une roulade."
+        },
+        {
+          "id": "piece-19",
+          "name": "Village Cocorico – moulin",
+          "hint": "Requis : Grappin. Après la course d'Igor, dans le moulin, sautez sur une pale puis sur la plateforme de droite."
+        },
+        {
+          "id": "piece-20",
+          "name": "Cimetière – course d'Igor",
+          "hint": "Requis : Grappin (Super-Grappin conseillé). Battez Igor en moins d'une minute dans sa tombe."
+        },
+        {
+          "id": "piece-21",
+          "name": "Village Cocorico – homme sur le toit",
+          "hint": "Requis : Grappin. Accrochez-vous au toit de la maison près de la tour de guet et parlez à l'homme assis."
+        },
+        {
+          "id": "piece-22",
+          "name": "Cratère du Péril – niche dans la paroi",
+          "hint": "Requis : Tunique Goron. Depuis l'entrée haute du cratère, descendez la paroi face au Temple du Feu jusqu'au renfoncement."
+        },
+        {
+          "id": "piece-23",
+          "name": "Cratère du Péril – sommet du volcan",
+          "hint": "Requis : Boléro du Feu et haricot magique. Plantez le haricot enfant (via le Boléro), revenez adulte et prenez la feuille."
+        },
+        {
+          "id": "piece-24",
+          "name": "Fontaine Zora – plateforme du fond",
+          "hint": "Enfant : sautez de plateforme en plateforme jusqu'à la plus éloignée."
+        },
+        {
+          "id": "piece-25",
+          "name": "Caverne Polaire – glace rose",
+          "hint": "Requis : Flamme Bleue (deux fois). Dans la première salle, faites fondre la glace qui l'emprisonne."
+        },
+        {
+          "id": "piece-26",
+          "name": "Fontaine Zora – fond du bassin",
+          "hint": "Requis : Bottes de Plomb. Adulte, plongez au fond du bassin aux blocs de glace."
+        },
+        {
+          "id": "piece-27",
+          "name": "Lac Hylia – toit du laboratoire",
+          "hint": "Requis : haricot magique. Adulte, prenez la feuille, descendez sur le toit bleu et montez l'échelle."
+        },
+        {
+          "id": "piece-28",
+          "name": "Lac Hylia – plongée au laboratoire",
+          "hint": "Requis : Écaille d'Or. Touchez le fond du bassin du laboratoire puis parlez au professeur."
+        },
+        {
+          "id": "piece-29",
+          "name": "Plaine d'Hyrule – grotte sous l'arbre",
+          "hint": "Requis : bombe et Écaille d'Or (ou Bottes de Plomb). Bombe au pied de l'arbre extérieur près de la rivière, à gauche du pont-levis, puis plongez."
+        },
+        {
+          "id": "piece-30",
+          "name": "Fleuve Zora – grenouilles (Chant des Tempêtes)",
+          "hint": "Enfant, depuis la souche près des grenouilles, jouez le Chant des Tempêtes."
+        },
+        {
+          "id": "piece-31",
+          "name": "Fleuve Zora – jeu des grenouilles",
+          "hint": "Enfant : jouez aux grenouilles les cinq chants non liés aux temples, puis réussissez leur jeu (A, ←, →, ↓, ←, →, ↓, A, ↓, A, ↓, →, ←, A)."
+        },
+        {
+          "id": "piece-32",
+          "name": "Place du Marché – Chasse au Trésor",
+          "hint": "Requis : Monocle de Vérité. De nuit, gagnez la Chasse au Trésor en repérant le bon coffre avec le monocle."
+        },
+        {
+          "id": "piece-33",
+          "name": "Forteresse Gerudo – coffre du toit",
+          "hint": "Requis : Super-Grappin (ou Chant de l'Épouvantail). Sur le toit de la forteresse, traversez jusqu'au grand coffre."
+        },
+        {
+          "id": "piece-34",
+          "name": "Forteresse Gerudo – archerie à cheval",
+          "hint": "Requis : 20 rubis. Faites 1000 points au tir à l'arc à cheval."
+        },
+        {
+          "id": "piece-35",
+          "name": "Colosse du Désert – sommet de l'arche",
+          "hint": "Requis : haricot magique. Plantez-le enfant (pendant le Temple de l'Esprit), revenez adulte et prenez la feuille."
+        },
+        {
+          "id": "piece-36",
+          "name": "Village Cocorico – maison des Skulltulas",
+          "hint": "Récompense pour 50 Skulltulas d'or (5e enfant libéré)."
+        }
+      ]
+    },
+    {
+      "id": "heart-containers",
+      "name": "Réceptacles de cœur",
+      "icon": "heart",
+      "color": "#E8456B",
+      "items": [
+        {
+          "id": "heart-deku",
+          "name": "Arbre Mojo – boss",
+          "hint": "Laissé par le boss du donjon Arbre Mojo."
+        },
+        {
+          "id": "heart-dodongo",
+          "name": "Caverne Dodongo – boss",
+          "hint": "Laissé par le boss du donjon Caverne Dodongo."
+        },
+        {
+          "id": "heart-jabu",
+          "name": "Ventre de Jabu-Jabu – boss",
+          "hint": "Laissé par le boss du donjon Ventre de Jabu-Jabu."
+        },
+        {
+          "id": "heart-forest",
+          "name": "Temple de la Forêt – boss",
+          "hint": "Laissé par le boss du donjon Temple de la Forêt."
+        },
+        {
+          "id": "heart-fire",
+          "name": "Temple du Feu – boss",
+          "hint": "Laissé par le boss du donjon Temple du Feu."
+        },
+        {
+          "id": "heart-water",
+          "name": "Temple de l'Eau – boss",
+          "hint": "Laissé par le boss du donjon Temple de l'Eau."
+        },
+        {
+          "id": "heart-shadow",
+          "name": "Temple de l'Ombre – boss",
+          "hint": "Laissé par le boss du donjon Temple de l'Ombre."
+        },
+        {
+          "id": "heart-spirit",
+          "name": "Temple de l'Esprit – boss",
+          "hint": "Laissé par le boss du donjon Temple de l'Esprit."
+        }
+      ]
+    },
+    {
+      "id": "bottles",
+      "name": "Flacons",
+      "icon": "bottle",
+      "color": "#4FA3D9",
+      "items": [
+        {
+          "id": "bottle-cuccos",
+          "name": "Village Cocorico – cocottes",
+          "hint": "Enfant : rapportez toutes les cocottes à la femme près de l'entrée du cimetière."
+        },
+        {
+          "id": "bottle-lonlon",
+          "name": "Ranch Lonlon – jeu des cocottes",
+          "hint": "Enfant : gagnez le jeu des super cocottes de Talon."
+        },
+        {
+          "id": "bottle-letter",
+          "name": "Lac Hylia – flacon à message",
+          "hint": "Requis : Écaille d'Argent. Au fond de l'eau, près de l'arrivée du Domaine Zora."
+        },
+        {
+          "id": "bottle-poes",
+          "name": "Place du Marché – vendeur d'âmes",
+          "hint": "Adulte : vendez-lui des Grandes Âmes de la Plaine d'Hyrule jusqu'à 1000 points (10 âmes)."
+        }
+      ]
+    }
+  ]
+}

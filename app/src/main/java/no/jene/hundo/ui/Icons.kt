@@ -24,12 +24,26 @@ val categoryIcons: Map<String, Int> = mapOf(
     "frog" to R.drawable.ic_cat_frog,
     "anchor" to R.drawable.ic_cat_anchor,
     "star" to R.drawable.ic_cat_star,
+    "spider" to R.drawable.ic_cat_spider,
+    "heart-piece" to R.drawable.ic_cat_heart_piece,
+    "bottle" to R.drawable.ic_cat_bottle,
+    "tank" to R.drawable.ic_cat_tank,
+    "missile" to R.drawable.ic_cat_missile,
+    "bolt" to R.drawable.ic_cat_bolt,
+    "beam" to R.drawable.ic_cat_beam,
+    "crystal" to R.drawable.ic_cat_crystal,
+    "ghost" to R.drawable.ic_cat_ghost,
 )
 
 /** Platform icons, by platform name as written in the game files. */
 private val platformIcons: Map<String, Int> = mapOf(
     "Nintendo DS" to R.drawable.ic_platform_dual_screen,
     "Nintendo 3DS" to R.drawable.ic_platform_dual_screen,
+    "Nintendo 64" to R.drawable.ic_platform_cartridge,
+    "Nintendo Switch" to R.drawable.ic_platform_hybrid,
+    "Nintendo Switch 2" to R.drawable.ic_platform_hybrid,
+    "Super Nintendo" to R.drawable.ic_platform_cartridge,
+    "NES" to R.drawable.ic_platform_cartridge,
 )
 
 @DrawableRes

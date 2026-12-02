@@ -15,8 +15,8 @@ android {
         targetSdk = 37       // Android 17
         // versionCode must increase with every APK installed on the phone,
         // otherwise Android refuses the update. versionName is what the user sees.
-        versionCode = 2
-        versionName = "0.2"
+        versionCode = 3
+        versionName = "0.3"
     }
 
     // Release signing key: the same key as Weight Calendar. The key file and passwords are NOT

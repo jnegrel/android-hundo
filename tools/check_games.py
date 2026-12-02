@@ -6,7 +6,8 @@ import json, pathlib, re, sys
 root = pathlib.Path(__file__).resolve().parent.parent / "app/src/main/assets/games"
 errors, game_ids = [], set()
 # Icon names known to the app (app/src/main/java/no/jene/hundo/ui/Icons.kt).
-ICONS = {"heart", "drop", "map", "frog", "anchor", "star"}
+ICONS = {"heart", "drop", "map", "frog", "anchor", "star", "spider", "heart-piece", "bottle",
+         "tank", "missile", "bolt", "beam", "crystal", "ghost"}
 for path in sorted(root.glob("*.json")):
     try:
         g = json.loads(path.read_text(encoding="utf-8"))

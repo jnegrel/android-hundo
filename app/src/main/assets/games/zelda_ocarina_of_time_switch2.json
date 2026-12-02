@@ -1,0 +1,847 @@
+{
+  "id": "zelda-ocarina-of-time-switch2",
+  "title": "The Legend of Zelda: Ocarina of Time",
+  "platform": "Nintendo Switch 2",
+  "year": 2026,
+  "language": "fr",
+  "sources": [
+    "Puissance-Zelda (https://www.puissance-zelda.com/27-Ocarina-of-Time-Remake/solution), indices reformulés"
+  ],
+  "categories": [
+    {
+      "id": "gold-skulltulas",
+      "name": "Skulltulas d'or",
+      "icon": "spider",
+      "color": "#E0A800",
+      "items": [
+        {
+          "id": "gs-001",
+          "name": "Arbre Mojo n°1 (enfant)",
+          "hint": "Étage le plus haut : éliminez la Skulltula qui bloque le passage de gauche, appuyez sur l'interrupteur puis sautez jusqu'au renfoncement."
+        },
+        {
+          "id": "gs-002",
+          "name": "Arbre Mojo n°2 (enfant)",
+          "hint": "1er sous-sol, sur la grille à droite de l'arrivée : tir au lance-pierre puis saut depuis la petite plateforme."
+        },
+        {
+          "id": "gs-003",
+          "name": "Arbre Mojo n°3 (enfant)",
+          "hint": "Requis : Lance-pierre des fées. Sur le lierre entre le rez-de-chaussée et le sous-sol ; tirez depuis le bas puis grimpez."
+        },
+        {
+          "id": "gs-004",
+          "name": "Arbre Mojo n°4 (enfant)",
+          "hint": "Requis : Bâton Mojo. Sous-sol, après la salle des bébés Gohma : brûlez les toiles ; derrière la Baba Mojo, sur le lierre."
+        },
+        {
+          "id": "gs-005",
+          "name": "Forêt Kokiri n°1 (enfant, nuit)",
+          "hint": "Sur la colline derrière la cabane des frères Je-Sais-Tout."
+        },
+        {
+          "id": "gs-006",
+          "name": "Forêt Kokiri n°2 (enfant)",
+          "hint": "Requis : Insecte en flacon. Insecte sur le trou près de la boutique."
+        },
+        {
+          "id": "gs-007",
+          "name": "Forêt Kokiri n°3 (enfant)",
+          "hint": "Requis : Grappin. Sur le toit de la cabane des jumelles."
+        },
+        {
+          "id": "gs-008",
+          "name": "Bois perdus n°1 (enfant)",
+          "hint": "Requis : Insecte en flacon. Depuis l'entrée côté Kokiri : gauche, puis encore gauche ; insecte sur le petit trou."
+        },
+        {
+          "id": "gs-009",
+          "name": "Bois perdus n°2 (enfant)",
+          "hint": "Requis : Insecte en flacon. Chemin droite, gauche, droite, gauche, gauche jusqu'à la clairière secrète ; insecte sur le trou à droite."
+        },
+        {
+          "id": "gs-010",
+          "name": "Bois perdus n°3 (adulte, nuit)",
+          "hint": "Requis : Haricot magique. Plantez un haricot enfant dans la clairière secrète (droite, gauche, droite, gauche, gauche) ; adulte, la plante mène à la corniche."
+        },
+        {
+          "id": "gs-011",
+          "name": "Sanctuaire de la forêt (adulte, nuit)",
+          "hint": "Requis : Grappin. Contre la paroi tout au fond à droite du labyrinthe, depuis le haut d'un mur."
+        },
+        {
+          "id": "gs-012",
+          "name": "Plaine d'Hyrule n°1 (enfant ou adulte)",
+          "hint": "Requis : Bombes, grappin ou boomerang. Grotte au sud de la plaine (à ouvrir à la bombe) : passez la grosse Skulltula, celle en or est au plafond au fond."
+        },
+        {
+          "id": "gs-013",
+          "name": "Plaine d'Hyrule n°2 (enfant ou adulte)",
+          "hint": "En sortant de la Forêt Kokiri, à gauche : roulade contre l'arbre isolé près de la fin du ruisseau."
+        },
+        {
+          "id": "gs-014",
+          "name": "Plaine d'Hyrule n°3 (enfant puis adulte)",
+          "hint": "Requis : Bombes. Grotte de la zone marécageuse (bombe) : tuez la Skulltula enfant, puis cassez la caisse une fois adulte."
+        },
+        {
+          "id": "gs-015",
+          "name": "Citadelle d'Hyrule (enfant)",
+          "hint": "Poste de garde à l'entrée de la citadelle : roulade dans les caisses du fond."
+        },
+        {
+          "id": "gs-016",
+          "name": "Château d'Hyrule n°1 (enfant)",
+          "hint": "Roulade contre l'arbre près du lierre qui descend vers les douves."
+        },
+        {
+          "id": "gs-017",
+          "name": "Château d'Hyrule n°2 (enfant)",
+          "hint": "Requis : Chant des tempêtes, bombes, boomerang. Arbre isolé du jardin extérieur (là où dormait Talon) : Chant des tempêtes, puis bombes sur les trois murs de pierre de la grotte."
+        },
+        {
+          "id": "gs-018",
+          "name": "Château de Ganon (adulte)",
+          "hint": "Requis : Grappin. Aux abords du château de Ganon (la source ne précise pas l'endroit exact)."
+        },
+        {
+          "id": "gs-019",
+          "name": "Ranch Lon Lon n°1 (enfant)",
+          "hint": "À gauche de l'entrée : roulade contre l'arbre brillant derrière la maison de Talon."
+        },
+        {
+          "id": "gs-020",
+          "name": "Ranch Lon Lon n°2 (enfant, nuit)",
+          "hint": "Requis : Boomerang. Sur la façade de la maison de Talon et Malon."
+        },
+        {
+          "id": "gs-021",
+          "name": "Ranch Lon Lon n°3 (enfant, nuit)",
+          "hint": "Requis : Boomerang. Sur le lierre en hauteur dans la tour."
+        },
+        {
+          "id": "gs-022",
+          "name": "Village Cocorico n°1 (enfant, nuit)",
+          "hint": "Roulade contre l'arbre au centre du village."
+        },
+        {
+          "id": "gs-023",
+          "name": "Village Cocorico n°2 (enfant, nuit)",
+          "hint": "Sur un mur de briques de la maison en construction."
+        },
+        {
+          "id": "gs-024",
+          "name": "Village Cocorico n°3 (enfant, nuit)",
+          "hint": "Sur la maison fermée près du début du Chemin du Péril."
+        },
+        {
+          "id": "gs-025",
+          "name": "Village Cocorico n°4 (enfant, nuit)",
+          "hint": "Requis : Lance-pierre des fées. Sur l'échelle de la tour d'observation."
+        },
+        {
+          "id": "gs-026",
+          "name": "Village Cocorico n°5 (enfant, nuit)",
+          "hint": "Sur la façade de la maison des Skulltulas."
+        },
+        {
+          "id": "gs-027",
+          "name": "Village Cocorico n°6 (adulte, nuit)",
+          "hint": "Requis : Grappin. Grappin sur le lierre à droite de la maison d'Impa ; depuis le toit, sur la paroi rocheuse au sud."
+        },
+        {
+          "id": "gs-028",
+          "name": "Cimetière n°1 (enfant)",
+          "hint": "Requis : Insecte en flacon. Insecte sur le trou au début de la rangée de tombes de gauche."
+        },
+        {
+          "id": "gs-029",
+          "name": "Cimetière n°2 (enfant ou adulte, nuit)",
+          "hint": "Requis : Grappin ou boomerang. Sur le mur derrière la cabane du fossoyeur."
+        },
+        {
+          "id": "gs-030",
+          "name": "Puits n°1 (enfant)",
+          "hint": "Requis : Boomerang, lunettes de vérité, petite clé. Au fond à droite de la salle centrale : passage sous le mur, salle aux trous (lunettes), puis battez le Like-Like."
+        },
+        {
+          "id": "gs-031",
+          "name": "Puits n°2 (enfant)",
+          "hint": "Requis : Boomerang, petite clé. Salle cachée au centre du canal, porte de gauche : derrière la Baba Mojo et les pots."
+        },
+        {
+          "id": "gs-032",
+          "name": "Puits n°3 (enfant)",
+          "hint": "Requis : Boomerang, lunettes de vérité, petite clé. Salle cachée au centre du canal, porte de droite : pont invisible (lunettes), au mur du fond."
+        },
+        {
+          "id": "gs-033",
+          "name": "Sentier de la montagne de la Mort n°1 (enfant)",
+          "hint": "Requis : Insecte en flacon. Insecte sur le trou devant l'entrée de la Caverne Dodongo, une fois le gros rocher détruit."
+        },
+        {
+          "id": "gs-034",
+          "name": "Sentier de la montagne de la Mort n°2 (adulte, nuit)",
+          "hint": "Requis : Masse des titans. Masse sur le rocher près de l'ancienne fleur bombe de la Caverne Dodongo ; au mur derrière."
+        },
+        {
+          "id": "gs-035",
+          "name": "Sentier de la montagne de la Mort n°3 (adulte, nuit)",
+          "hint": "Requis : Masse des titans. Après le Temple du Feu, masse sur un rocher de la montée vers le sommet ; sur la paroi derrière."
+        },
+        {
+          "id": "gs-036",
+          "name": "Sentier de la montagne de la Mort n°4 (enfant ou adulte)",
+          "hint": "Requis : Bombes. Bombe sur le mur fissuré à mi-chemin entre le début du sentier et la Caverne Dodongo."
+        },
+        {
+          "id": "gs-037",
+          "name": "Village Goron n°1 (enfant)",
+          "hint": "Requis : Bombes. Étage le plus haut, salle du fond : faites sauter les rochers jusqu'à la caisse, puis roulade dedans."
+        },
+        {
+          "id": "gs-038",
+          "name": "Village Goron n°2 (adulte)",
+          "hint": "Requis : Grappin. Au plafond, à l'arrière de la plateforme en hauteur."
+        },
+        {
+          "id": "gs-039",
+          "name": "Caverne Dodongo n°1 (enfant)",
+          "hint": "Requis : Rien (ou Bombes). Premier couloir : mur fissuré (Dodongo Junior ou bombe), petite salle gardée par trois chauves-souris."
+        },
+        {
+          "id": "gs-040",
+          "name": "Caverne Dodongo n°2 (enfant)",
+          "hint": "Requis : Lance-pierre des fées. Salle au grand escalier, sur le lierre de l'étage."
+        },
+        {
+          "id": "gs-041",
+          "name": "Caverne Dodongo n°3 (enfant)",
+          "hint": "Requis : Bombes. Mur fissuré juste avant le grand pont au-dessus du crâne de Dodongo ; derrière le rocher de la salle suivante."
+        },
+        {
+          "id": "gs-042",
+          "name": "Caverne Dodongo n°4 (enfant)",
+          "hint": "Requis : Bombes. Salle cachée au fond de la caverne (mur fissuré), gardée par un Armos."
+        },
+        {
+          "id": "gs-043",
+          "name": "Caverne Dodongo n°5 (adulte)",
+          "hint": "Requis : Grappin, Chant de l’épouvantail. Premier couloir : Chant de l'épouvantail au tourbillon de paille en hauteur, grappin vers Pierre ; au mur derrière."
+        },
+        {
+          "id": "gs-044",
+          "name": "Cratère de la montagne de la Mort n°1 (enfant)",
+          "hint": "Roulade dans la caisse à gauche de l'entrée."
+        },
+        {
+          "id": "gs-045",
+          "name": "Cratère de la montagne de la Mort n°2 (enfant)",
+          "hint": "Requis : Insecte en flacon, Boléro du feu. Arrivé par le Boléro du Feu : insecte sur le trou à haricot."
+        },
+        {
+          "id": "gs-046",
+          "name": "Rivière Zora n°1 (enfant)",
+          "hint": "Requis : Insecte en flacon. Insecte sur la terre à côté du vendeur de haricots."
+        },
+        {
+          "id": "gs-047",
+          "name": "Rivière Zora n°2 (enfant, nuit)",
+          "hint": "Sur un pilier au pied de la cascade du Domaine Zora."
+        },
+        {
+          "id": "gs-048",
+          "name": "Rivière Zora n°3 (adulte, nuit)",
+          "hint": "Requis : Grappin. Depuis les hauteurs de la pierre à potin : sur une paroi sud."
+        },
+        {
+          "id": "gs-049",
+          "name": "Rivière Zora n°4 (adulte, nuit)",
+          "hint": "Requis : Grappin. Après le passage étroit, en haut à gauche."
+        },
+        {
+          "id": "gs-050",
+          "name": "Domaine Zora (adulte)",
+          "hint": "Requis : Grappin. Au sommet de la falaise de plongeon, au mur à gauche du bord."
+        },
+        {
+          "id": "gs-051",
+          "name": "Fontaine Zora n°1 (enfant, nuit)",
+          "hint": "Requis : Boomerang. Sur un mur près d'une ruine qui sort de l'eau."
+        },
+        {
+          "id": "gs-052",
+          "name": "Fontaine Zora n°2 (enfant)",
+          "hint": "Roulade contre l'arbre au fond à droite."
+        },
+        {
+          "id": "gs-053",
+          "name": "Fontaine Zora n°3 (adulte, nuit)",
+          "hint": "Requis : Super grappin, lunettes de vérité, gantelets d’argent. Soulevez les rochers noirs près de la fontaine de la Grande Fée ; tunnel aux Skulltulas invisibles (lunettes) ; au plafond après la grosse Skulltula."
+        },
+        {
+          "id": "gs-054",
+          "name": "Lac Hylia n°1 (enfant, nuit)",
+          "hint": "Requis : Boomerang. Sur le mur du laboratoire côté eau ; tirez depuis le pont."
+        },
+        {
+          "id": "gs-055",
+          "name": "Lac Hylia n°2 (enfant)",
+          "hint": "Requis : Insecte en flacon. Insecte sur le trou près de la porte du laboratoire."
+        },
+        {
+          "id": "gs-056",
+          "name": "Lac Hylia n°3 (enfant, nuit)",
+          "hint": "Au sud-ouest, grotte gardée par un Araknon bleu."
+        },
+        {
+          "id": "gs-057",
+          "name": "Lac Hylia n°4 (adulte)",
+          "hint": "Requis : Grappin, bottes de plomb. Au fond du bassin du laboratoire (bottes de plomb), roulade dans la caisse."
+        },
+        {
+          "id": "gs-058",
+          "name": "Lac Hylia n°5 (adulte, nuit)",
+          "hint": "Requis : Super grappin. Super grappin sur le lierre au-dessus de la branche de l'arbre blanc, puis grimpez."
+        },
+        {
+          "id": "gs-059",
+          "name": "Ventre de Jabu-Jabu n°1 (enfant)",
+          "hint": "Requis : Lance-pierre des fées. Salle de la carte : montez le niveau de l'eau, près des mantas."
+        },
+        {
+          "id": "gs-060",
+          "name": "Ventre de Jabu-Jabu n°2 (enfant)",
+          "hint": "Requis : Boomerang. Salle de Ruto : après les tentacules, trou au fond à gauche ; celle sur le mur."
+        },
+        {
+          "id": "gs-061",
+          "name": "Ventre de Jabu-Jabu n°3 (enfant)",
+          "hint": "Requis : Boomerang. Salle de Ruto : après les tentacules, trou au fond à gauche ; celle du couloir vers Big Octo."
+        },
+        {
+          "id": "gs-062",
+          "name": "Ventre de Jabu-Jabu n°4 (enfant)",
+          "hint": "Requis : Lance-pierre des fées. Avant-dernière salle, sur le lierre."
+        },
+        {
+          "id": "gs-063",
+          "name": "Temple de la forêt n°1 (adulte)",
+          "hint": "Requis : Grappin. Première salle : grimpez à l'arbre mort, retournez-vous et regardez en haut."
+        },
+        {
+          "id": "gs-064",
+          "name": "Temple de la forêt n°2 (adulte)",
+          "hint": "Requis : Grappin. Au mur au fond de la grande salle centrale."
+        },
+        {
+          "id": "gs-065",
+          "name": "Temple de la forêt n°3 (adulte)",
+          "hint": "Requis : Grappin. Jardin ouest, partie haute (couloir ouest redressé) : au bout du parapet."
+        },
+        {
+          "id": "gs-066",
+          "name": "Temple de la forêt n°4 (adulte)",
+          "hint": "Requis : Grappin, chant de l’épouvantail. Étage du jardin est : Chant de l'épouvantail, grappin vers Pierre."
+        },
+        {
+          "id": "gs-067",
+          "name": "Temple de la forêt n°5 (adulte)",
+          "hint": "Requis : Grappin. Au sous-sol, dans une des petites salles du mécanisme pivotant."
+        },
+        {
+          "id": "gs-068",
+          "name": "Temple du feu n°1 (adulte)",
+          "hint": "Requis : Chant du temps. Grande salle au pont de bois, tout à gauche : plateforme mobile, Chant du Temps sur le bloc bleu ; derrière les dalles maudites et le Like-Like."
+        },
+        {
+          "id": "gs-069",
+          "name": "Temple du feu n°2 (adulte)",
+          "hint": "Requis : Bombe. Labyrinthe aux rochers roulants : mur fissuré au nord-est."
+        },
+        {
+          "id": "gs-070",
+          "name": "Temple du feu n°3 (adulte)",
+          "hint": "Entrée : salle à droite du grand escalier, deuxième porte ; dalles maudites puis Like-Like."
+        },
+        {
+          "id": "gs-071",
+          "name": "Temple du feu n°4 (adulte)",
+          "hint": "Requis : Grappin, chant de l’épouvantail. Haut de la salle aux rochers : Chant de l'épouvantail au tourbillon de paille, grappin vers l'ascenseur ; sur les grilles."
+        },
+        {
+          "id": "gs-072",
+          "name": "Temple du feu n°5 (adulte)",
+          "hint": "Requis : Grappin, chant de l’épouvantail. Même chemin que la précédente : au mur près de l'entrée de la grande salle ronde."
+        },
+        {
+          "id": "gs-073",
+          "name": "Caverne polaire n°1 (adulte)",
+          "hint": "Requis : Grappin. Au mur de la salle du mécanisme rotatif."
+        },
+        {
+          "id": "gs-074",
+          "name": "Caverne polaire n°2 (adulte)",
+          "hint": "Requis : Grappin, flamme bleue. Salle du mécanisme : flamme bleue sur la glace rouge à l'est ; derrière une colonne côté gauche."
+        },
+        {
+          "id": "gs-075",
+          "name": "Caverne polaire n°3 (adulte)",
+          "hint": "Requis : Grappin. Salle du bloc à pousser sur la glace, au mur."
+        },
+        {
+          "id": "gs-076",
+          "name": "Temple de l'eau n°1 (adulte)",
+          "hint": "Requis : Grappin. Pilier central rempli d'eau : coulez sous la grille, au mur face au petit coffre."
+        },
+        {
+          "id": "gs-077",
+          "name": "Temple de l'eau n°2 (adulte)",
+          "hint": "Requis : Bombes, grappin. Eau à mi-hauteur, salle de Ruto : mur fissuré en surface, salle des coquillos."
+        },
+        {
+          "id": "gs-078",
+          "name": "Temple de l'eau n°3 (adulte)",
+          "hint": "Requis : Super grappin, bottes de plomb. Rivière souterraine (après le super grappin), au-dessus d'un petit tourbillon ; bottes de plomb."
+        },
+        {
+          "id": "gs-079",
+          "name": "Temple de l'eau n°4 (adulte)",
+          "hint": "Requis : Super grappin. Au plafond à l'intérieur du pilier central."
+        },
+        {
+          "id": "gs-080",
+          "name": "Temple de l'eau n°5 (adulte)",
+          "hint": "Requis : Super grappin. Parcours de la clé d'or, vers la fin : derrière la cascade, sur le mur de droite."
+        },
+        {
+          "id": "gs-081",
+          "name": "Temple de l'ombre n°1 (adulte)",
+          "hint": "Requis : Super grappin, lunettes de vérité. Salle aux guillotines : chemin caché à gauche (lunettes), piège rotatif, chauves-souris et Like-Like."
+        },
+        {
+          "id": "gs-082",
+          "name": "Temple de l'ombre n°2 (adulte)",
+          "hint": "Requis : Super grappin. Salle des pièges écraseurs : cellule de gauche."
+        },
+        {
+          "id": "gs-083",
+          "name": "Temple de l'ombre n°3 (adulte)",
+          "hint": "Requis : Super grappin. Premier couloir aux ventilateurs : sur la paroi d'un gouffre (bottes de plomb)."
+        },
+        {
+          "id": "gs-084",
+          "name": "Temple de l'ombre n°4 (adulte)",
+          "hint": "Requis : Super grappin, chant de l'épouvantail. Navire fantôme encore immobile : Chant de l'épouvantail, cellule en hauteur."
+        },
+        {
+          "id": "gs-085",
+          "name": "Temple de l'ombre n°5 (adulte)",
+          "hint": "Requis : Bombes. Près du boss, labyrinthe invisible : porte de gauche, salle aux trois crânes à faire sauter."
+        },
+        {
+          "id": "gs-086",
+          "name": "Vallée Gerudo n°1 (enfant, nuit)",
+          "hint": "Requis : Boomerang. Sous le ponton en bois à l'entrée de la vallée."
+        },
+        {
+          "id": "gs-087",
+          "name": "Vallée Gerudo n°2 (enfant)",
+          "hint": "Requis : Insecte en flacon. Avec la cocotte, plateforme de la Gerudo en bas du ravin ; insecte sur le trou."
+        },
+        {
+          "id": "gs-088",
+          "name": "Vallée Gerudo n°3 (adulte, nuit)",
+          "hint": "Requis : Super grappin. Sur la paroi derrière la tente des ouvriers."
+        },
+        {
+          "id": "gs-089",
+          "name": "Vallée Gerudo n°4 (adulte, nuit)",
+          "hint": "Requis : Super grappin. Derrière la grande colonne de pierre près de la tente."
+        },
+        {
+          "id": "gs-090",
+          "name": "Forteresse Gerudo n°1 (adulte, nuit)",
+          "hint": "Requis : Super grappin. En hauteur dans la forteresse, accessible de plusieurs endroits."
+        },
+        {
+          "id": "gs-091",
+          "name": "Forteresse Gerudo n°2 (adulte, nuit)",
+          "hint": "Requis : Carte Gerudo, super grappin. Sur la dernière cible du terrain d'archerie à cheval."
+        },
+        {
+          "id": "gs-092",
+          "name": "Désert des Mirages (adulte)",
+          "hint": "Requis : Super grappin. Au sous-sol du refuge en pierre au milieu du désert."
+        },
+        {
+          "id": "gs-093",
+          "name": "Colosse de la Déesse maléfique n°1 (enfant)",
+          "hint": "Requis : Insecte en flacon, Requiem des esprits. Requiem des esprits, enfant : insecte sur le trou devant le temple."
+        },
+        {
+          "id": "gs-094",
+          "name": "Colosse de la Déesse maléfique n°2 (adulte, nuit)",
+          "hint": "Requis : Super grappin. Renfoncement à droite du colosse."
+        },
+        {
+          "id": "gs-095",
+          "name": "Colosse de la Déesse maléfique n°3 (adulte, nuit)",
+          "hint": "Requis : Haricot magique. Plante du haricot (planté enfant devant le temple) : elle survole une zone sinon inaccessible."
+        },
+        {
+          "id": "gs-096",
+          "name": "Temple de l'esprit n°1 (enfant)",
+          "hint": "Requis : Boomerang. Rez-de-chaussée, porte de droite : salle aux chauves-souris, sur la grille."
+        },
+        {
+          "id": "gs-097",
+          "name": "Temple de l'esprit n°2 (enfant)",
+          "hint": "Salle centrale, près du genou gauche de la statue."
+        },
+        {
+          "id": "gs-098",
+          "name": "Temple de l'esprit n°3 (enfant)",
+          "hint": "Requis : Boomerang. Dernier couloir avant le Hache-viande : au-dessus de la porte, retournez-vous."
+        },
+        {
+          "id": "gs-099",
+          "name": "Temple de l'esprit n°4 (enfant)",
+          "hint": "Requis : Chant du temps. Salle aux rochers : bloc temporel, alcôve au fond à gauche."
+        },
+        {
+          "id": "gs-100",
+          "name": "Temple de l'esprit n°5 (enfant)",
+          "hint": "Requis : Bottes des airs, super grappin, chant de l’épouvantail. Bottes des airs jusqu'à la main droite de la statue, Chant de l'épouvantail, grappin vers Pierre."
+        }
+      ]
+    },
+    {
+      "id": "heart-pieces",
+      "name": "Fragments de cœur",
+      "icon": "heart-piece",
+      "color": "#E8456B",
+      "items": [
+        {
+          "id": "piece-01",
+          "name": "Ruelle n°1 (enfant)",
+          "hint": "De nuit, ramenez le chien blanc de la ruelle à sa maîtresse, à l'entrée de la place du marché (pas lors de la première visite)."
+        },
+        {
+          "id": "piece-02",
+          "name": "Citadelle d'Hyrule (enfant)",
+          "hint": "Requis : Au moins 30 rubis. Gagnez trois parties au Bowling Teigneux (ouvert après la Caverne Dodongo)."
+        },
+        {
+          "id": "piece-03",
+          "name": "Ruelle n°2 (enfant)",
+          "hint": "Requis : Lunettes de vérité. De nuit, gagnez la Chasse au Trésor de la ruelle ; les lunettes montrent le bon coffre."
+        },
+        {
+          "id": "piece-04",
+          "name": "Plaine d'Hyrule n°1 (adulte puis enfant)",
+          "hint": "Coffre verrouillé sous les arches près de la Vallée Gerudo : lisez la pensée de fée voisine adulte, puis ouvrez-le enfant."
+        },
+        {
+          "id": "piece-05",
+          "name": "Plaine d'Hyrule n°2 (adulte puis enfant)",
+          "hint": "Requis : Bombes, 100 rubis. Adulte, à gauche en sortant de la citadelle le long des murailles : trou à faire sauter et pensée de fée (mot de passe). Enfant, achetez-le à la Peste Mojo du trou."
+        },
+        {
+          "id": "piece-06",
+          "name": "Ranch Lon Lon (enfant)",
+          "hint": "Dans la tour du fond, poussez les caisses pour dégager le petit trou du coin."
+        },
+        {
+          "id": "piece-07",
+          "name": "Village Cocorico n°1 (adulte)",
+          "hint": "En sortant de la tombe d'Igor par le moulin : sautez sur la partie tournante puis vers le fragment."
+        },
+        {
+          "id": "piece-08",
+          "name": "Village Cocorico n°2 (adulte)",
+          "hint": "Requis : Grappin. Sortez par la porte du fond de l'apothicaire, grappin sur le lierre du toit bleu, parlez à l'homme assis."
+        },
+        {
+          "id": "piece-09",
+          "name": "Village Cocorico n°3 (enfant ou adulte)",
+          "hint": "Enfant : déposé par Kaepora Gaebora sur la maison d'Impa, descendez sur l'étable. Adulte : grappin sur le lierre derrière la maison d'Impa."
+        },
+        {
+          "id": "piece-10",
+          "name": "Maison des Skulltulas (enfant ou adulte)",
+          "hint": "Requis : 50 crânes d’or. Récompense pour 50 Skulltulas d'or."
+        },
+        {
+          "id": "piece-11",
+          "name": "Cimetière n°1 (enfant)",
+          "hint": "Requis : Quelques dizaines de rubis. Entre 18 h et 21 h, payez Igor pour creuser dans la terre meuble jusqu'à le déterrer."
+        },
+        {
+          "id": "piece-12",
+          "name": "Cimetière n°2 (adulte)",
+          "hint": "Requis : Haricot magique. Haricot planté enfant près de l'emplacement de la future tombe d'Igor ; adulte, cassez la caisse en hauteur."
+        },
+        {
+          "id": "piece-13",
+          "name": "Cimetière n°3 (adulte)",
+          "hint": "Requis : Grappin. Traversez la tombe d'Igor en moins d'une minute."
+        },
+        {
+          "id": "piece-14",
+          "name": "Cimetière n°4 (enfant et adulte)",
+          "hint": "Coffre dans la tombe la plus au sud-est."
+        },
+        {
+          "id": "piece-15",
+          "name": "Bois perdus n°1 (enfant)",
+          "hint": "Requis : Chant de Saria. À gauche dès l'entrée des Bois Perdus : depuis la souche face au Skull Kid, jouez le Chant de Saria."
+        },
+        {
+          "id": "piece-16",
+          "name": "Bois perdus n°2 (enfant)",
+          "hint": "Requis : Ocarina. Première zone à droite : depuis la souche basse, répétez les airs des deux Skull Kids (3e réussite)."
+        },
+        {
+          "id": "piece-17",
+          "name": "Sentier de la montagne de la Mort (adulte)",
+          "hint": "Requis : Haricot magique. Haricot planté enfant devant le tunnel de la Caverne Dodongo ; adulte, la plante passe au-dessus du tunnel."
+        },
+        {
+          "id": "piece-18",
+          "name": "Village Goron (enfant)",
+          "hint": "Requis : Bâton Mojo, bracelet Goron ou bombes. Allumez toutes les torches du bas (bâton Mojo enflammé chez Darunia), puis bombe dans le vase géant au moment du visage souriant."
+        },
+        {
+          "id": "piece-19",
+          "name": "Cratère de la montagne de la Mort n°1 (enfant)",
+          "hint": "Requis : 100 rubis. Par le sommet, achetez-le 100 rubis à la Peste marchande du cratère."
+        },
+        {
+          "id": "piece-20",
+          "name": "Cratère de la montagne de la Mort n°2 (adulte)",
+          "hint": "Requis : Masse des titans. Près de la fontaine des fées, descendez par les deux grilles (Masse des titans) : il est en bas."
+        },
+        {
+          "id": "piece-21",
+          "name": "Cratère de la montagne de la Mort n°3 (adulte)",
+          "hint": "Requis : Haricot magique, Boléro du feu. Haricot planté enfant devant le Temple du Feu (via le Boléro) ; adulte, la plante mène au sommet d'une cheminée."
+        },
+        {
+          "id": "piece-22",
+          "name": "Rivière Zora n°1 (enfant)",
+          "hint": "Requis : Haricot magique, Boléro du feu. Renfoncement à gauche à mi-chemin : jouez le Chant des tempêtes aux crapauds."
+        },
+        {
+          "id": "piece-23",
+          "name": "Rivière Zora n°2 (enfant)",
+          "hint": "Requis : Berceuse de Zelda, chant du Soleil, chant d’Epona, chant du temps, chant de Saria, chant des tempêtes. Même endroit : jouez les six chants principaux aux crapauds, puis réussissez leur jeu (faire sauter celui sous le papillon)."
+        },
+        {
+          "id": "piece-24",
+          "name": "Rivière Zora n°3 (enfant ou adulte)",
+          "hint": "Cocotte près de la grille derrière le vendeur de haricots, puis seconde cocotte dans le trou après le lierre ; planez vers la plateforme (adulte : Bottes des airs)."
+        },
+        {
+          "id": "piece-25",
+          "name": "Rivière Zora n°4 (enfant ou adulte)",
+          "hint": "Gardez la cocotte du début jusqu'au bout et planez vers la plateforme face à l'entrée du Domaine Zora (adulte : Bottes des airs)."
+        },
+        {
+          "id": "piece-26",
+          "name": "Domaine Zora (enfant)",
+          "hint": "Requis : Bâton Mojo. Torches avec un bâton Mojo : salle du trône, brasero de l'escalier, boutique, dans l'eau, puis les deux derrière la cascade (les quatre dernières en même temps)."
+        },
+        {
+          "id": "piece-27",
+          "name": "Fontaine Zora n°1 (adulte)",
+          "hint": "Sautez de bloc de glace en bloc de glace."
+        },
+        {
+          "id": "piece-28",
+          "name": "Fontaine Zora n°2 (adulte)",
+          "hint": "Requis : Bottes de plomb. Bottes de plomb au fond du bassin."
+        },
+        {
+          "id": "piece-29",
+          "name": "Étang de pêche (enfant)",
+          "hint": "Requis : 10 rubis. Enfant, à l'étang de pêche : un poisson de plus de 50 cm."
+        },
+        {
+          "id": "piece-30",
+          "name": "Lac Hylia n°1 (adulte)",
+          "hint": "Requis : Haricot magique. Haricot planté enfant près du laboratoire ; adulte, la plante mène au toit."
+        },
+        {
+          "id": "piece-31",
+          "name": "Lac Hylia n°2 (enfant et adulte)",
+          "hint": "Requis : Écaille d’or. Avec l'Écaille d'or (poisson de plus de 60 cm adulte), touchez le fond du bassin du laboratoire."
+        },
+        {
+          "id": "piece-32",
+          "name": "Vallée Gerudo n°1 (enfant et adulte)",
+          "hint": "Enfant : cocotte vers la petite plateforme au coffre de l'autre côté du ravin. Adulte : grappin sur le coffre."
+        },
+        {
+          "id": "piece-33",
+          "name": "Vallée Gerudo n°2 (enfant et adulte)",
+          "hint": "Avec la cocotte, planez sous la cascade de droite vers l'escalier caché ; renfoncement en haut."
+        },
+        {
+          "id": "piece-34",
+          "name": "Forteresse Gerudo n°1 (adulte)",
+          "hint": "Requis : Super grappin. Sur les toits de la forteresse, Chant de l'épouvantail pour rejoindre le grand coffre."
+        },
+        {
+          "id": "piece-35",
+          "name": "Forteresse Gerudo n°2 (adulte)",
+          "hint": "Requis : 30 rubis, arc des fées, Epona. De jour, 1000 points ou plus à l'archerie à cheval (30 rubis la partie)."
+        },
+        {
+          "id": "piece-36",
+          "name": "Colosse de la Déesse maléfique (adulte)",
+          "hint": "Requis : Haricot magique, Requiem des esprits. Haricot planté enfant près de l'entrée du Temple de l'Esprit ; adulte, sautez de la plante sur l'arche."
+        }
+      ]
+    },
+    {
+      "id": "heart-containers",
+      "name": "Réceptacles de cœur",
+      "icon": "heart",
+      "color": "#E8456B",
+      "items": [
+        {
+          "id": "heart-deku",
+          "name": "Arbre Mojo – boss",
+          "hint": "Laissé par le boss du donjon Arbre Mojo."
+        },
+        {
+          "id": "heart-dodongo",
+          "name": "Caverne Dodongo – boss",
+          "hint": "Laissé par le boss du donjon Caverne Dodongo."
+        },
+        {
+          "id": "heart-jabu",
+          "name": "Ventre de Jabu-Jabu – boss",
+          "hint": "Laissé par le boss du donjon Ventre de Jabu-Jabu."
+        },
+        {
+          "id": "heart-forest",
+          "name": "Temple de la forêt – boss",
+          "hint": "Laissé par le boss du donjon Temple de la forêt."
+        },
+        {
+          "id": "heart-fire",
+          "name": "Temple du feu – boss",
+          "hint": "Laissé par le boss du donjon Temple du feu."
+        },
+        {
+          "id": "heart-water",
+          "name": "Temple de l'eau – boss",
+          "hint": "Laissé par le boss du donjon Temple de l'eau."
+        },
+        {
+          "id": "heart-shadow",
+          "name": "Temple de l'ombre – boss",
+          "hint": "Laissé par le boss du donjon Temple de l'ombre."
+        },
+        {
+          "id": "heart-spirit",
+          "name": "Temple de l'esprit – boss",
+          "hint": "Laissé par le boss du donjon Temple de l'esprit."
+        }
+      ]
+    },
+    {
+      "id": "bottles",
+      "name": "Flacons",
+      "icon": "bottle",
+      "color": "#4FA3D9",
+      "items": [
+        {
+          "id": "bottle-1",
+          "name": "Citadelle d'Hyrule – apothicaire",
+          "hint": "Enfant : offert lors de votre première visite, pour attraper un insecte."
+        },
+        {
+          "id": "bottle-2",
+          "name": "Ranch Lon Lon – jeu des cocottes",
+          "hint": "Enfant, de jour : trouvez les trois super cocottes de Talon à temps."
+        },
+        {
+          "id": "bottle-3",
+          "name": "Village Cocorico – cocottes",
+          "hint": "Enfant : ramenez les sept cocottes dans l'enclos de la femme aux cheveux rouges (certaines demandent de planer avec une autre cocotte)."
+        },
+        {
+          "id": "bottle-4",
+          "name": "Lac Hylia – lettre de la princesse",
+          "hint": "Enfant, avec l'Écaille d'argent : plongez près des colonnes, puis montrez la lettre au roi Zora."
+        },
+        {
+          "id": "bottle-5",
+          "name": "Citadelle d'Hyrule – marchand d'âmes",
+          "hint": "Adulte : apportez 5 Âmes (500 points) au marchand de l'ancienne caserne."
+        }
+      ]
+    },
+    {
+      "id": "big-poes",
+      "name": "Âmes",
+      "icon": "ghost",
+      "color": "#9B7BD8",
+      "items": [
+        {
+          "id": "poe-01",
+          "name": "Âme n°1",
+          "hint": "Adulte, à cheval : sautez l'obstacle voilé de blanc sous une lanterne violette. Muret en face de la citadelle, derrière le panneau de pierre. Capturez-la dans un flacon."
+        },
+        {
+          "id": "poe-02",
+          "name": "Âme n°2",
+          "hint": "Adulte, à cheval : sautez l'obstacle voilé de blanc sous une lanterne violette. Petite barrière en bois près du Ranch Lon Lon. Capturez-la dans un flacon."
+        },
+        {
+          "id": "poe-03",
+          "name": "Âme n°3",
+          "hint": "Adulte, à cheval : sautez l'obstacle voilé de blanc sous une lanterne violette. Rocher à l'ouest de la citadelle, visible depuis son entrée. Capturez-la dans un flacon."
+        },
+        {
+          "id": "poe-04",
+          "name": "Âme n°4",
+          "hint": "Adulte, à cheval : sautez l'obstacle voilé de blanc sous une lanterne violette. Muret à l'est du Ranch Lon Lon. Capturez-la dans un flacon."
+        },
+        {
+          "id": "poe-05",
+          "name": "Âme n°5",
+          "hint": "Adulte, à cheval : sautez l'obstacle voilé de blanc sous une lanterne violette. Grosse branche à l'ouest de la Forêt Kokiri. Capturez-la dans un flacon."
+        },
+        {
+          "id": "poe-06",
+          "name": "Âme n°6",
+          "hint": "Adulte, à cheval : sautez l'obstacle voilé de blanc sous une lanterne violette. Branche au sud du petit marécage en forme de crabe. Capturez-la dans un flacon."
+        },
+        {
+          "id": "poe-07",
+          "name": "Âme n°7",
+          "hint": "Adulte, à cheval : sautez l'obstacle voilé de blanc sous une lanterne violette. Branche au milieu du bois au sud du Ranch Lon Lon. Capturez-la dans un flacon."
+        },
+        {
+          "id": "poe-08",
+          "name": "Âme n°8",
+          "hint": "Adulte, à cheval : sautez l'obstacle voilé de blanc sous une lanterne violette. Branche à l'ouest du Ranch Lon Lon, près d'un énorme rocher. Capturez-la dans un flacon."
+        },
+        {
+          "id": "poe-09",
+          "name": "Âme n°9",
+          "hint": "Adulte, à cheval : sautez l'obstacle voilé de blanc sous une lanterne violette. Muret à l'ouest de la branche précédente, dans la partie désertique. Capturez-la dans un flacon."
+        },
+        {
+          "id": "poe-10",
+          "name": "Âme n°10",
+          "hint": "Adulte, à cheval : sautez l'obstacle voilé de blanc sous une lanterne violette. Branche au coin nord-ouest du Ranch Lon Lon. Capturez-la dans un flacon."
+        }
+      ]
+    }
+  ]
+}
