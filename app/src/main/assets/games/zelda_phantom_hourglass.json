@@ -1,0 +1,599 @@
+{
+  "id": "zelda-phantom-hourglass",
+  "title": "The Legend of Zelda: Phantom Hourglass",
+  "platform": "Nintendo DS",
+  "year": 2007,
+  "language": "fr",
+  "sources": [
+    "Puissance-Zelda (https://www.puissance-zelda.com/13-Phantom_Hourglass/solution), indices reformulés",
+    "Zelda Wiki (https://zeldawiki.wiki/wiki/Golden_Frog)"
+  ],
+  "categories": [
+    {
+      "id": "hearts",
+      "name": "Réceptacles de cœur",
+      "items": [
+        {
+          "id": "heart-boss01",
+          "name": "Temple du Feu – boss",
+          "hint": "Dans le coffre qui apparaît après avoir vaincu le boss du Temple du Feu (Île du Feu)."
+        },
+        {
+          "id": "heart-boss02",
+          "name": "Temple du Vent – boss",
+          "hint": "Dans le coffre qui apparaît après avoir vaincu le boss du Temple du Vent (Île du Vent)."
+        },
+        {
+          "id": "heart-boss03",
+          "name": "Temple du Courage – boss",
+          "hint": "Dans le coffre qui apparaît après avoir vaincu le boss du Temple du Courage (Île Molida)."
+        },
+        {
+          "id": "heart-boss04",
+          "name": "Navire Fantôme – boss",
+          "hint": "Dans le coffre qui apparaît après avoir vaincu le boss du Navire Fantôme."
+        },
+        {
+          "id": "heart-boss05",
+          "name": "Temple Goron – boss",
+          "hint": "Dans le coffre qui apparaît après avoir vaincu le boss du Temple Goron (Île Goron)."
+        },
+        {
+          "id": "heart-boss06",
+          "name": "Temple de la Glace – boss",
+          "hint": "Dans le coffre qui apparaît après avoir vaincu le boss du Temple de la Glace (Île du Gel)."
+        },
+        {
+          "id": "heart-boss07",
+          "name": "Temple de Mutoh – boss",
+          "hint": "Dans le coffre qui apparaît après avoir vaincu le boss du Temple de Mutoh (Île des Ruines)."
+        },
+        {
+          "id": "heart-fishing",
+          "name": "Île Bonnan – le romantique",
+          "hint": "Pêchez le légendaire Poséïdoine, puis montrez-le à l'aventurier romantique de l'Île Bonnan."
+        },
+        {
+          "id": "heart-roaming-ship",
+          "name": "Bateau itinérant (mer du Nord-Ouest)",
+          "hint": "Bateau itinérant de la mer du Nord-Ouest : frappez le héros plus de 100 fois."
+        },
+        {
+          "id": "heart-mystery-ship",
+          "name": "Bateau mystère – 1500 rubis",
+          "hint": "En vente 1500 rubis sur le Bateau Mystère."
+        },
+        {
+          "id": "heart-molida-archery",
+          "name": "Île Molida – jeu de l'arc",
+          "hint": "Jeu de l'arc de l'Île Molida : 2000 points ou plus."
+        },
+        {
+          "id": "heart-maze-expert",
+          "name": "Île Dédale – niveau expert",
+          "hint": "Récompense du niveau expert du labyrinthe de l'Île Dédale."
+        },
+        {
+          "id": "heart-shop",
+          "name": "Boutique – 2000 rubis",
+          "hint": "En vente 2000 rubis en boutique, une fois le sac proposé acheté."
+        }
+      ]
+    },
+    {
+      "id": "power-gems",
+      "name": "Gouttes de Force",
+      "items": [
+        {
+          "id": "power01",
+          "name": "Île du Feu",
+          "hint": "Récompense d'Astrid (la voyante) après le Temple du Feu."
+        },
+        {
+          "id": "power02",
+          "name": "Île Canon",
+          "hint": "Requis : bombes. Première grotte, mur fissuré à l'extrême sud-est : le coffre est derrière."
+        },
+        {
+          "id": "power03",
+          "name": "Île du Vent",
+          "hint": "Requis : pelle. Côté ouest, creusez le monticule pour libérer un courant d'air qui mène au coffre surélevé."
+        },
+        {
+          "id": "power04",
+          "name": "Temple du Vent",
+          "hint": "2e sous-sol, côté ouest de la grande salle."
+        },
+        {
+          "id": "power05",
+          "name": "Île Melka n°1",
+          "hint": "Requis : bombes. Faites sauter la paroi fissurée à l'est du Temple du Roi des Mers ; coffre au fond de la grotte, après les plateformes."
+        },
+        {
+          "id": "power06",
+          "name": "Île Melka n°2",
+          "hint": "Requis : 500 rubis. En vente à la boutique (aussi disponible à celle de l'Île Molida)."
+        },
+        {
+          "id": "power07",
+          "name": "Île Melka n°3",
+          "hint": "Siwan la donne après la libération de l'Esprit de la Sagesse. S'il est absent, demandez au barman."
+        },
+        {
+          "id": "power08",
+          "name": "Temple du Roi des Mers n°1",
+          "hint": "Requis : aucun. 4e sous-sol : détruisez tous les yeux spectraux de l'étage, un coffre apparaît."
+        },
+        {
+          "id": "power09",
+          "name": "Temple du Roi des Mers n°2",
+          "hint": "Requis : arc. 3e sous-sol : flèche dans l'œil en hauteur à droite de la salle, puis foncez au coffre."
+        },
+        {
+          "id": "power10",
+          "name": "Temple du Roi des Mers n°3",
+          "hint": "Requis : arc ou boomerang. 7e sous-sol : depuis le piquet nord-est, touchez l'interrupteur, puis courez au coffre un peu plus au sud."
+        },
+        {
+          "id": "power11",
+          "name": "Temple du Courage n°1",
+          "hint": "Requis : bombes. Rez-de-chaussée : bombe sur le mur à droite de la stèle du coin nord-ouest, coffre juste derrière."
+        },
+        {
+          "id": "power12",
+          "name": "Temple du Courage n°2",
+          "hint": "Requis : arc. 1er étage, salle des plateformes mobiles : touchez les deux yeux."
+        },
+        {
+          "id": "power13",
+          "name": "Île Goron",
+          "hint": "Requis : bombes. Labyrinthe au nord-est de l'île : l'interrupteur au sol baisse les pics, contournez par l'ouest."
+        },
+        {
+          "id": "power14",
+          "name": "Île du Gel",
+          "hint": "Requis : grappin. Plaine gelée (est de l'île) : grimpez via les piquets au sud, coffre dans la partie est."
+        },
+        {
+          "id": "power15",
+          "name": "Île Molida",
+          "hint": "Requis : grappin. Grotte derrière la maison de Moran : blocs sur l'eau puis grappin vers le coffre surélevé."
+        },
+        {
+          "id": "power16",
+          "name": "Île des Esprits",
+          "hint": "Requis : grappin. Petite zone à l'est de l'île, coffre en hauteur."
+        },
+        {
+          "id": "power17",
+          "name": "Île Bonnan",
+          "hint": "Requis : grappin. Îlot au sud-ouest de l'île."
+        },
+        {
+          "id": "power18",
+          "name": "Île des Morts",
+          "hint": "Requis : pelle et bombes. Creusez pour ouvrir la grotte souterraine, puis faites sauter le mur fissuré."
+        },
+        {
+          "id": "power19",
+          "name": "Île des Ruines",
+          "hint": "Après avoir brisé le Sceau Royal (eau évacuée) : coffre au nord-ouest du labyrinthe."
+        },
+        {
+          "id": "power20",
+          "name": "Boîte aux lettres",
+          "hint": "Envoyée par courrier par Mutoh une fois son temple terminé."
+        }
+      ]
+    },
+    {
+      "id": "wisdom-gems",
+      "name": "Gouttes de Sagesse",
+      "items": [
+        {
+          "id": "wisdom01",
+          "name": "En mer",
+          "hint": "Requis : 500 rubis. Vendue par Terry (bateau-boutique)."
+        },
+        {
+          "id": "wisdom02",
+          "name": "Île du Vent",
+          "hint": "Grotte ouest : descendez dans la zone en contrebas pleine de mini-blins."
+        },
+        {
+          "id": "wisdom03",
+          "name": "Île Molida",
+          "hint": "Requis : Clé Solaire et pelle. Après la porte solaire, remontez à la surface et creusez la terre meuble : une grotte s'ouvre."
+        },
+        {
+          "id": "wisdom04",
+          "name": "Temple du Courage",
+          "hint": "Requis : arc. 1er sous-sol, coin nord-est : orientez la sphère vers le haut et tirez pour toucher l'œil."
+        },
+        {
+          "id": "wisdom05",
+          "name": "Île Sazu",
+          "hint": "Coffre en hauteur : prenez une cocotte devant la maison de Sazu et planez vers la droite."
+        },
+        {
+          "id": "wisdom06",
+          "name": "Île Bonnan",
+          "hint": "Requis : lettre de Jolène. Après le Navire Fantôme, le facteur vous livre par erreur une lettre pour Joanne : apportez-la-lui."
+        },
+        {
+          "id": "wisdom07",
+          "name": "Île Melka",
+          "hint": "Requis : arc et bombes. Par la grotte à l'est du Temple du Roi des Mers, gagnez l'îlot nord-est ; passez le musicien et allez à l'est."
+        },
+        {
+          "id": "wisdom08",
+          "name": "Temple du Roi des Mers n°1",
+          "hint": "Requis : boomerang. 9e sous-sol : éliminez les quatre Wizzrobes."
+        },
+        {
+          "id": "wisdom09",
+          "name": "Temple du Roi des Mers n°2",
+          "hint": "Requis : bombes téléguidées. 2e sous-sol, sanctuaire nord-ouest : envoyez une bombe par le trou sur l'interrupteur puis courez au coffre."
+        },
+        {
+          "id": "wisdom10",
+          "name": "Île du Feu",
+          "hint": "Retournez voir Astrid après avoir libéré l'Esprit de la Sagesse."
+        },
+        {
+          "id": "wisdom11",
+          "name": "Île Goron",
+          "hint": "Requis : 20 rubis. Réussir le quiz du chef Goron."
+        },
+        {
+          "id": "wisdom12",
+          "name": "Temple de la Glace n°1",
+          "hint": "Requis : bombes. 2e étage : l'interrupteur de couleur abaisse les blocs bleus, coffre dans la zone ouest."
+        },
+        {
+          "id": "wisdom13",
+          "name": "Temple de la Glace n°2",
+          "hint": "1er sous-sol : coffre à l'extrême nord-est, derrière la porte verrouillée."
+        },
+        {
+          "id": "wisdom14",
+          "name": "Île du Gel",
+          "hint": "Requis : grappin. Sud-ouest de l'île, à gauche de la maison du Skimo : montez l'escalier au sud puis grappin."
+        },
+        {
+          "id": "wisdom15",
+          "name": "Boîte aux lettres n°1",
+          "hint": "Envoyée par Aroo après avoir récupéré l'Aquanine."
+        },
+        {
+          "id": "wisdom16",
+          "name": "Boîte aux lettres n°2",
+          "hint": "Requis : bombes et 20 rubis. Jouez au jeu de Salvatore (est de l'Île Bonnan, par le tunnel central et un mur fissuré) ; la Goutte arrive par courrier le lendemain."
+        },
+        {
+          "id": "wisdom17",
+          "name": "Île des Ruines n°1",
+          "hint": "Après le Sceau Royal : au nord de la pyramide du premier chevalier, poussez la grosse boule de pierre ouest pour dégager le pont."
+        },
+        {
+          "id": "wisdom18",
+          "name": "Île des Ruines n°2",
+          "hint": "Après le Sceau Royal : grotte au nord-ouest, coffre parmi les rubis."
+        },
+        {
+          "id": "wisdom19",
+          "name": "Île Dédale n°1",
+          "hint": "Requis : 20 rubis et bombes. Pendant le jeu, côté est : bombe au sud du coffre entouré de murs."
+        },
+        {
+          "id": "wisdom20",
+          "name": "Île Dédale n°2",
+          "hint": "Requis : 20 rubis, arc et bombes. Récompense du niveau débutant du labyrinthe (4 statues à frapper)."
+        }
+      ]
+    },
+    {
+      "id": "courage-gems",
+      "name": "Gouttes de Courage",
+      "items": [
+        {
+          "id": "courage01",
+          "name": "Île des Esprits",
+          "hint": "Coffre sur la partie centrale, à l'est de l'entrée de la grotte."
+        },
+        {
+          "id": "courage02",
+          "name": "Île du Vent",
+          "hint": "Grotte au sud-est : faites exploser l'entrée avec un chou-péteur voisin."
+        },
+        {
+          "id": "courage03",
+          "name": "Temple du Vent",
+          "hint": "1er sous-sol, plateforme en hauteur atteinte grâce aux courants d'air."
+        },
+        {
+          "id": "courage04",
+          "name": "Temple du Courage",
+          "hint": "Requis : bombes. 2e étage, après la porte de la Grande Clé : mur fissuré derrière l'escalier du boss."
+        },
+        {
+          "id": "courage05",
+          "name": "Île Melka",
+          "hint": "Requis : arc et bombes. Grotte à l'est du Temple du Roi des Mers : au milieu du grand pont, tirez vers le sud."
+        },
+        {
+          "id": "courage06",
+          "name": "Temple du Roi des Mers n°1",
+          "hint": "8e sous-sol : posez le cristal triangle, puis empruntez le chemin invisible au nord du coffre apparu."
+        },
+        {
+          "id": "courage07",
+          "name": "Temple du Roi des Mers n°2",
+          "hint": "Requis : grappin et arc. 1er sous-sol près de l'entrée : corde entre les deux piliers de la fosse, puis flèche dans l'œil au nord."
+        },
+        {
+          "id": "courage08",
+          "name": "En mer n°1",
+          "hint": "Requis : 500 rubis. Vendue par le Vendeur Masqué du Bateau Mystère."
+        },
+        {
+          "id": "courage09",
+          "name": "En mer n°2",
+          "hint": "Donnée par Linebeck après avoir repoussé le premier abordage de monstres."
+        },
+        {
+          "id": "courage10",
+          "name": "Île des Esses n°1",
+          "hint": "Requis : pelle. Creusez en bas à gauche de la zone en contrebas, au sud de l'île."
+        },
+        {
+          "id": "courage11",
+          "name": "Île des Esses n°2",
+          "hint": "Requis : arc. Zone en contrebas au nord : battez les deux cyclopes."
+        },
+        {
+          "id": "courage12",
+          "name": "Boîte aux lettres",
+          "hint": "Envoyée par Ptigoron après avoir récupéré l'Alzanine."
+        },
+        {
+          "id": "courage13",
+          "name": "Île Goron",
+          "hint": "Requis : grappin. Près du Goron peureux (centre du village) : grappin sur la pierre en hauteur au sud."
+        },
+        {
+          "id": "courage14",
+          "name": "Île du Feu",
+          "hint": "Requis : grappin. Îlot au nord de l'île."
+        },
+        {
+          "id": "courage15",
+          "name": "Île Molida",
+          "hint": "Requis : grappin. Petite île à l'ouest du Temple du Courage."
+        },
+        {
+          "id": "courage16",
+          "name": "Île Bonnan",
+          "hint": "Requis : bombes et grappin. Grotte reliant l'ouest et l'est, puis îlot au nord : coffre de droite."
+        },
+        {
+          "id": "courage17",
+          "name": "Île Inconnue",
+          "hint": "Requis : grappin. Grotte centrale : à droite jusqu'au pilier, coffre visible au nord-est."
+        },
+        {
+          "id": "courage18",
+          "name": "Île des Morts",
+          "hint": "Requis : bombes. Première grotte : bombe sur le mur à l'ouest des livres ; salle cachée aux roupirs, coffres au fond."
+        },
+        {
+          "id": "courage19",
+          "name": "Île des Ruines",
+          "hint": "Après le Sceau Royal : nord-est de l'île près du temple de Helte, coffre en contrebas."
+        },
+        {
+          "id": "courage20",
+          "name": "Temple de Mutoh",
+          "hint": "Requis : marteau. 2e sous-sol, coin sud-ouest."
+        }
+      ]
+    },
+    {
+      "id": "treasure-maps",
+      "name": "Cartes au trésor",
+      "items": [
+        {
+          "id": "map01",
+          "name": "Île Canon",
+          "hint": "Requis : carte marine du Nord-Ouest. Sur le chemin qui fait le tour de l'île, petit sentier à droite en allant vers le sud. Trésor : pièce de bateau."
+        },
+        {
+          "id": "map02",
+          "name": "Île Molida n°1",
+          "hint": "Requis : pelle. Grotte secrète de Bonnan : creusez sous le palmier au nord du village. Trésor : Sable de vie (+1 min)."
+        },
+        {
+          "id": "map03",
+          "name": "Île Molida n°2",
+          "hint": "Requis : pelle et grappin. Hauteurs à l'est de la maison de Moran : libérez la cocotte du tonneau, planez jusqu'à la terre meuble devant l'arbre. Trésor : pièce de bateau."
+        },
+        {
+          "id": "map04",
+          "name": "Île Molida n°3",
+          "hint": "Après le Navire Fantôme : la fillette qui joue près du port. Trésor : pièce de bateau."
+        },
+        {
+          "id": "map05",
+          "name": "Île Inconnue",
+          "hint": "Requis : pelle. Ouest de l'île, devant la statue près du tout petit bassin. Trésor : trésor."
+        },
+        {
+          "id": "map06",
+          "name": "Île du Vent n°1",
+          "hint": "Grotte ouest, zone en contrebas pleine de mini-blins. Trésor : pièce de bateau."
+        },
+        {
+          "id": "map07",
+          "name": "Île du Vent n°2",
+          "hint": "Extrême sud-est de la zone des éoliennes. Trésor : pièce de bateau."
+        },
+        {
+          "id": "map08",
+          "name": "Île Melka n°1",
+          "hint": "Requis : grue de récupération (lettre d'Eddo) et 50 rubis. L'homme du ponton la vend. Trésor : Sable de vie (+1 min)."
+        },
+        {
+          "id": "map09",
+          "name": "Île Melka n°2",
+          "hint": "Requis : pelle. Devant l'arbre près de l'entrée de la réserve de Siwan. Trésor : pièce de bateau."
+        },
+        {
+          "id": "map10",
+          "name": "Île Melka n°3",
+          "hint": "Une fois les trois Esprits libérés : le musicien de l'îlot nord-est. Trésor : pièce de bateau."
+        },
+        {
+          "id": "map11",
+          "name": "Île Bonnan n°1",
+          "hint": "Requis : pelle. Devant la maison de Bonnan, au nord-ouest. Trésor : pièce de bateau."
+        },
+        {
+          "id": "map12",
+          "name": "Île Bonnan n°2",
+          "hint": "Requis : bombes, grappin et pelle. Par la grotte ouest-est puis l'îlot nord : creusez entre les deux coffres. Trésor : pièce de bateau."
+        },
+        {
+          "id": "map13",
+          "name": "Île Sazu",
+          "hint": "Requis : pelle. Reliez les quatre dalles par deux lignes : creusez à leur croisement, au sud. Trésor : pièce de bateau."
+        },
+        {
+          "id": "map14",
+          "name": "Temple du Roi des Mers n°1",
+          "hint": "Requis : arc. 6e sous-sol : flèche dans l'œil nord-ouest, coffre au nord-est. Trésor : Sable de vie (+1 min)."
+        },
+        {
+          "id": "map15",
+          "name": "Temple du Roi des Mers n°2",
+          "hint": "Requis : bombes téléguidées et pelle. 4e sous-sol : interrupteur nord-ouest, escalier vers le 5e ; pelle pour le courant d'air, puis interrupteur. Trésor : Sable de vie (+1 min)."
+        },
+        {
+          "id": "map16",
+          "name": "Temple du Roi des Mers n°3",
+          "hint": "Requis : marteau. 10e sous-sol : interrupteur à l'extrême sud-ouest. Trésor : pièce de bateau."
+        },
+        {
+          "id": "map17",
+          "name": "Temple du Roi des Mers n°4",
+          "hint": "Requis : marteau. Sortie droite du 11e vers le 12e sous-sol : interrupteur, puis saut depuis l'empreinte au marteau et course au coffre. Trésor : 300 rubis."
+        },
+        {
+          "id": "map18",
+          "name": "Île du Feu n°1",
+          "hint": "Requis : pelle. Sous-sol de la maison d'Astrid, terre meuble en bas à droite. Trésor : pièce de bateau."
+        },
+        {
+          "id": "map19",
+          "name": "Île du Feu n°2",
+          "hint": "Requis : pelle. Carré d'herbe à l'est du volcan. Trésor : Sable de vie (+1 min)."
+        },
+        {
+          "id": "map20",
+          "name": "Île Goron n°1",
+          "hint": "Requis : arc et pelle. Jeune Goron effrayé au centre : creusez pour un courant d'air, montez et abattez les trois blobs électriques. Trésor : pièce de bateau."
+        },
+        {
+          "id": "map21",
+          "name": "Île Goron n°2",
+          "hint": "Requis : bombes téléguidées. Interrupteur au sud du labyrinthe, puis course au coffre nord-est. Trésor : pièce de bateau."
+        },
+        {
+          "id": "map22",
+          "name": "Temple Goron",
+          "hint": "Requis : pelle (et bombe ou chou-péteur). Rez-de-chaussée : courant d'air vers la plateforme nord-est, puis activez l'interrupteur en contrebas. Trésor : pièce de bateau."
+        },
+        {
+          "id": "map23",
+          "name": "Île du Gel",
+          "hint": "Requis : pelle. Centre de l'îlot en bas à gauche du village. Trésor : pièce de bateau."
+        },
+        {
+          "id": "map24",
+          "name": "Île Bonnepelle n°1",
+          "hint": "Requis : pelle. Jeu de fouille (hasard). Trésor : pièce de bateau."
+        },
+        {
+          "id": "map25",
+          "name": "Île Bonnepelle n°2",
+          "hint": "Requis : pelle. Jeu de fouille (hasard). Trésor : pièce de bateau."
+        },
+        {
+          "id": "map26",
+          "name": "Île Bonnepelle n°3",
+          "hint": "Requis : pelle et carte marine du Nord-Est. Jeu de fouille (hasard). Trésor : pièce de bateau."
+        },
+        {
+          "id": "map27",
+          "name": "Île Bonnepelle n°4",
+          "hint": "Requis : pelle et carte marine du Nord-Est. Jeu de fouille (hasard). Trésor : pièce de bateau."
+        },
+        {
+          "id": "map28",
+          "name": "En mer",
+          "hint": "Mer du Nord-Est : videz le bateau itinérant de ses monstres, puis parlez à l'Homme au Sourire. Trésor : pièce de bateau."
+        },
+        {
+          "id": "map29",
+          "name": "Île des Morts n°1",
+          "hint": "Requis : pelle. Coffre à l'extrême est, près du petit bassin, accessible par la grotte souterraine (à ouvrir en creusant). Trésor : pièce de bateau."
+        },
+        {
+          "id": "map30",
+          "name": "Île des Morts n°2",
+          "hint": "Requis : bombes. Salle cachée aux roupirs (mur à l'ouest des livres, première grotte) : coffre du fond. Trésor : trésor."
+        },
+        {
+          "id": "map31",
+          "name": "Île Dédale",
+          "hint": "Requis : 50 rubis et arc. Récompense du niveau moyen du labyrinthe (8 statues à frapper). Trésor : pièce de bateau."
+        }
+      ]
+    },
+    {
+      "id": "golden-frogs",
+      "name": "Grenouilles dorées",
+      "items": [
+        {
+          "id": "frog-nw",
+          "name": "Mer du Nord-Ouest",
+          "hint": "À mi-chemin entre l'Île du Vent et l'Île Bonnan. Tirez au canon quand elle saute pour voir son symbole."
+        },
+        {
+          "id": "frog-sw-melka",
+          "name": "Mer du Sud-Ouest – près de l'Île Melka",
+          "hint": "À mi-chemin entre l'Île Melka et l'Île du Feu."
+        },
+        {
+          "id": "frog-sw-molida",
+          "name": "Mer du Sud-Ouest – près de l'Île Molida",
+          "hint": "Au nord-ouest de l'Île Molida."
+        },
+        {
+          "id": "frog-se-gel",
+          "name": "Mer du Sud-Est – près de l'Île du Gel",
+          "hint": "Au nord-ouest de l'Île du Gel, sur la route de l'île nord-est de la carte."
+        },
+        {
+          "id": "frog-se-esses",
+          "name": "Mer du Sud-Est – près de l'Île des Esses",
+          "hint": "Au nord de l'Île des Esses."
+        },
+        {
+          "id": "frog-ne",
+          "name": "Mer du Nord-Est – près de l'Île des Morts",
+          "hint": "Au sud de l'Île des Morts (sud-est de la carte du Nord-Est). La dernière du jeu."
+        }
+      ]
+    }
+  ]
+}

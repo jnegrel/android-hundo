@@ -1,0 +1,19 @@
+<resources>
+    <string name="search_games">Chercher un jeu</string>
+    <string name="search_items">Chercher un objet</string>
+    <string name="all_platforms">Toutes</string>
+    <string name="no_games">Aucun jeu ne correspond.</string>
+    <string name="no_items">Rien à afficher.</string>
+    <string name="back">Retour</string>
+    <string name="only_missing">Manquants seulement</string>
+    <string name="progress">%1$d / %2$d</string>
+    <string name="show_hint">Voir l\'indice</string>
+    <string name="hide_hint">Cacher l\'indice</string>
+    <string name="draft_data">Données provisoires : listes en cours de complétion</string>
+    <string name="reset_game">Réinitialiser</string>
+    <string name="reset_confirm">Décocher tous les objets de %1$s ?</string>
+    <string name="reset">Réinitialiser</string>
+    <string name="cancel">Annuler</string>
+    <string name="expand_all">Tout déplier</string>
+    <string name="collapse_all">Tout replier</string>
+</resources>

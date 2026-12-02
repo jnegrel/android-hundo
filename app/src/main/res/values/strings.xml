@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Hundo</string>
+    <string name="search_games">Search a game</string>
+    <string name="search_items">Search an item</string>
+    <string name="all_platforms">All</string>
+    <string name="no_games">No game matches.</string>
+    <string name="no_items">Nothing to show.</string>
+    <string name="back">Back</string>
+    <string name="only_missing">Only missing</string>
+    <string name="progress">%1$d / %2$d</string>
+    <string name="show_hint">Show hint</string>
+    <string name="hide_hint">Hide hint</string>
+    <string name="draft_data">Draft data: lists still being completed</string>
+    <string name="reset_game">Reset progress</string>
+    <string name="reset_confirm">Uncheck every item of %1$s?</string>
+    <string name="reset">Reset</string>
+    <string name="cancel">Cancel</string>
+    <string name="expand_all">Expand all</string>
+    <string name="collapse_all">Collapse all</string>
+</resources>

@@ -1,0 +1,4 @@
+<!-- Theme used only while the app starts, before Compose draws the real screen. -->
+<resources>
+    <style name="Theme.Hundo" parent="android:Theme.Material.NoActionBar" />
+</resources>

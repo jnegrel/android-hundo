@@ -1,0 +1,16 @@
+# Build outputs and IDE files
+.gradle/
+build/
+local.properties
+.idea/
+.kotlin/
+*.iml
+captures/
+
+# Signing keys and built APKs: never in version control
+*.jks
+*.keystore
+/*.apk
+
+# Downloaded guide pages (third-party content, reference only)
+/sources/
